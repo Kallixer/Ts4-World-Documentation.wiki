@@ -1,4 +1,4 @@
-> Type: 0x153D2219
+> **Type:** 0x153D2219
 
 *Reference pointing towards the world file's Water Manifest resource*
 
