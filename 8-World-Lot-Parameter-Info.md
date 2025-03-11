@@ -1,6 +1,6 @@
-> Type: 0x3BF8FD86
+> **Type:** 0x3BF8FD86
 
-> Contains: LotID
+> **Contains:** LotID
 
 *Some parameters for all the lots in the world.*
 
