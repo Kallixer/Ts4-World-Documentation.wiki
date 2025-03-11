@@ -6,7 +6,6 @@
 ---
 ##### **Data:**
 	Version: Resource Version
-	WaterManifestResource: 
-		(ResourceKey) Points towards the Water Manifest File
+		WaterManifestResource: (ResourceKey for Water Manifest)
 
 ---
