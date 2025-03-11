@@ -14,5 +14,3 @@
 			U1:
 			VFXName:
 			VFXNameHash:
-
----
