@@ -1,0 +1,67 @@
+> Type: 0xFCB1A1E4
+
+> Contains: LotID
+
+*Data for different spawnpoints, OceanEntryPoints, Stairs in world etc. Also a list of all lots in the world linking them to a World Laonding Strip*
+
+All lots link to the same World Landing Strip
+
+Related: [[Footprint]], [[World Landing Strip (WOD)]]
+
+---
+### Data
+	Lots: [List]
+		Lot:0: (Always present)
+			FootprintKey: (ResourceKey, always empty in Lot:0)
+			Locators: [List] (World spawn points, see list below)
+				Entry:
+					DefinitionInstance:
+					FootprintKey: (ResourceKey for Footprint)
+					Orientation:
+					Position:
+					Scale:
+			LotID: 00000000 (Always for Lot:0)
+			Objects: [List]
+			Objects2: [List] (Holds parameters for off-lot stairs)
+				Entry:
+					Locators:
+						DefinitionInstance:
+						FootprintKey: (ResourceKey for Footprint)
+						Orientation:
+						Position:
+						Scale:
+					U1:
+			ObjectsNoScript: [List]
+			U1:
+		Entry: (Actual Lot)
+			FootprintKey: (ResourceKey for World Landing Strip)
+			Locators: [List] (Lot spawn points)
+				Entry:
+					DefinitionInstance:
+					FootprintKey: (ResourceKey for Footprint)
+					Orientation:
+					Position:
+					Scale:
+			LotID: ID for specific lot
+			Objects: [List]
+			Objects2: [List]
+			ObjectsNoScript: [List]
+			U1:
+	Version: Resource Version
+
+---
+### Types of Locators for Lot:0
+
+|        Type        |           Description            |
+| :----------------: | :------------------------------: |
+|  OceanEntryPoint   | Point where sim can enter ocean  |
+|   Spawner_Walkby   |      Spawnpoint for walkbys      |
+| Spawner_RearWalkby |                                  |
+|  GenericWaypoint   | Waypoints for walking/bike paths |
+
+### Types of Locators for Lot:\*\*\*\*\*\*
+
+|          Type          | Description |
+| :--------------------: | :---------: |
+| Spawner_VisitorArrival |             |
+|    Spawner_Visitor     |             |
