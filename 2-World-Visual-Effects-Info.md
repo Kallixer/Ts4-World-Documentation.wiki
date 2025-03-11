@@ -3,7 +3,7 @@
 *Visual effect placement/data (fountains, trains, butterflies etc.)*
 
 ---
-##### **Data:**
+## **Data**
 	Items: [List]
 		Entry:
 			DefinitionInstance:
