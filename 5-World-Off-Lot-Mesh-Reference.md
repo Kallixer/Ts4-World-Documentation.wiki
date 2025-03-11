@@ -2,7 +2,7 @@
 
 *Reference pointing towards World Off Lot Mesh. Seems unused by newer worlds?*
 
-- Related: [[World Off Lot Mesh]]
+Related: [[World Off Lot Mesh]]
 
 ---
 ### Data
