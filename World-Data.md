@@ -19,7 +19,7 @@
 							Tag: SIZZ
 							TileCountZ:
 						Position:
-							Position: Lot Coordinates
+							Position: Lot coordinates
 							Tag: POS
 						Rotation:
 							Rotation: Lot rotation
