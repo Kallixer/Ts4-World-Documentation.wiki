@@ -1,7 +1,8 @@
-*World day/night light (What powers the Sunblind mod by Softerhaze)*
+> **Type:** 0x19301120
+
+*World day/night light*
 
 ---
-##### **Data:**
-	
-
----
+### Data
+	Timelines: [List]
+	Version: Resource Version
