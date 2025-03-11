@@ -1,4 +1,4 @@
-### World Resources
+## World Resources
 1. [[World Water Manifest]]
 2. [[World Visual Effects Info]]
 3. [[World Timeline Color]]
