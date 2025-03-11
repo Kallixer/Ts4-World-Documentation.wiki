@@ -1,4 +1,4 @@
-# General Info
+## General Info
 This is and will continue to be a very WIP documentation of the World file in The Sims 4.\
 Also note that this is NOT meant to be a tutorial for creating any type of world related mod, but rather a breakdown of the files related.
 
