@@ -1,1 +1,1 @@
-[World Visual Effects Info](World Visual Effects Info)
+1. [[World Visual Effects Info]]
