@@ -1,6 +1,6 @@
 > **Type:** 0x19301120
 
-*World day/night light*
+*World day/night light data*
 
 ---
 ### Data
