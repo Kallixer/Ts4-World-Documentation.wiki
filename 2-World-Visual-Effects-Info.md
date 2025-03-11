@@ -1,4 +1,4 @@
-> Type: 0x5BE29703
+> **Type:** 0x5BE29703
 
 *Visual effect placement/data (fountains, trains, butterflies etc.)*
 
