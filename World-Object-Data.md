@@ -52,12 +52,25 @@ Related: [[Footprint]], [[World Landing Strip]]
 ---
 ### Types of Locators for Lot:0
 
-|        Type        |           Description            |
-| :----------------: | :------------------------------: |
-|  OceanEntryPoint   | Point where sim can enter ocean  |
-|   Spawner_Walkby   |      Spawnpoint for walkbys      |
-| Spawner_RearWalkby |                                  |
-|  GenericWaypoint   | Waypoints for walking/bike paths |
+|        Type        |           Description            |     Hash IDs       |
+| :----------------: | :------------------------------: |                    |
+|  OceanEntryPoint   | Point where sim can enter ocean  |  0000000000032E57  |
+|   Spawner_Walkby   |      Spawnpoint for walkbys      |  00000000000062B3  |
+| Spawner_RearWalkby |                                  |  00000000000062B4  |
+| GenericWaypoint_00 | Waypoints for walking/bike paths |  0000000000064ABC  |
+| GenericWaypoint_01 | Waypoints for walking/bike paths |  0000000000064AC1  |
+| GenericWaypoint_02 | Waypoints for walking/bike paths |  0000000000064ABD  |
+| GenericWaypoint_03 | Waypoints for walking/bike paths |  0000000000064ABE  |
+| GenericWaypoint_04 | Waypoints for walking/bike paths |                    |
+| GenericWaypoint_05 | Waypoints for walking/bike paths |  0000000000064AC0  |
+| GenericWaypoint_06 | Waypoints for walking/bike paths |  0000000000064ACC  |
+| GenericWaypoint_07 | Waypoints for walking/bike paths |  0000000000064ACD  |
+| GenericWaypoint_08 | Waypoints for walking/bike paths |  0000000000064ACE  |
+| GenericWaypoint_09 | Waypoints for walking/bike paths |  0000000000064ACF  |
+| GenericWaypoint_10 | Waypoints for walking/bike paths |  0000000000064AD0  |
+| GenericWaypoint_11 | Waypoints for walking/bike paths |  0000000000064AD1  |
+| GenericWaypoint_12 | Waypoints for walking/bike paths |  0000000000064AD2  |
+
 
 ### Types of Locators for Lot:\*\*\*\*\*\*
 
