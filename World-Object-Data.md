@@ -82,7 +82,24 @@ Related: [[Footprint]], [[World Landing Strip]]
 |   Spawner_Organizations_ArtsPark    |                                  |  0000000000039D1D  |  9CAA00C1130048D2  |
 |   Spawner_Organizations_ArtsQuad    |                                  |  0000000000039C6E  |  9CAA00C1130048D2  |
 |  Spawner_Organizations_ScienceQuad  |                                  |  0000000000039C75  |  9CAA00C1130048D2  |
+|    Spawner_CottageWorld_Foxhole     |                                  |  00000000000452E0  |  9CAA00C1130048D2  |
+|  Spawner_CottageWorld_CritterTender |                                  |  00000000000452E1  |  9CAA00C1130048D2  |
+|            Spawner_Pier             |                                  |  000000000004FA0E  |  9CAA00C1130048D2  |
+|       spawner_Walkby_Shell_01       |                                  |  0000000000051080  |  9CAA00C1130048D2  |
 |      Spawner_EP18World_ShadyNPC     |                                  |  000000000006C356  |  9CAA00C1130048D2  |
+|         Spawner_MagicPortal         |                                  |  00000000000379EE  |  68AD31F2CEF11600  |
+|   Spawner_Batuu_Patrol_FirstOrder   |                                  |  000000000003D05E  |  9CAA00C1130048D2  |
+| Spawner_Batuu_FOOutpost_HoldingCell |                                  |  000000000003C880  |  9CAA00C1130048D2  |
+|      Spawner_Batuu_NPC_LTAgnon      |                                  |  000000000003C820  |  9CAA00C1130048D2  |
+|  Spawner_Batuu_Patrol_Resistance_1  |                                  |  000000000003D05F  |  9CAA00C1130048D2  |
+|  Spawner_Batuu_Patrol_Resistance_2  |                                  |  000000000003D060  |  9CAA00C1130048D2  |
+|     Spawner_Batuu_NPC_ViMoradi      |                                  |  000000000003C81F  |  9CAA00C1130048D2  |
+|  Spawner_Arrival_HighResistanceRep  |                                  |  000000000003D18C  |  9CAA00C1130048D2  |
+|          Spawner_Starship           |                                  |  000000000003C6F4  |  9CAA00C1130048D2  |
+| Spawner_Batuu_MainStrip_FO_Entrance |                                  |  000000000003C881  |  9CAA00C1130048D2  |
+|       Spawner_Batuu_Dwelling        |                                  |  000000000003C6C6  |  9CAA00C1130048D2  |
+|       Spawner_WolfTown_Greg         |                                  |  000000000004C532  |  9CAA00C1130048D2  |
+|     communityBoardObjectLocator     |                                  |  000000000005858C  |  6383E18C8E9ED3D6  |
 |         GenericWaypoint_00          | Waypoints for walking/bike paths |  0000000000064ABC  |  6383E18C8E9ED3D6  |
 |         GenericWaypoint_01          | Waypoints for walking/bike paths |  0000000000064AC1  |  6383E18C8E9ED3D6  |
 |         GenericWaypoint_02          | Waypoints for walking/bike paths |  0000000000064ABD  |  6383E18C8E9ED3D6  |
