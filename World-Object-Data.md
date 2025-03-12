@@ -60,6 +60,14 @@ Related: [[Footprint]], [[World Landing Strip]]
 
 
 ---
+### Types of Objects2 for Lot:0
+
+|                 Type                |           Description            |     Hash IDs       |    FootprintKey    |
+| :---------------------------------: | :------------------------------: | :----------------: | :----------------: |
+|           WB_stairArch_01           |  Staircase Identifier for Sims   |  0000000000038896  |  3F6D069932E62E79  |
+
+
+
 ### Types of Locators for Lot:0
 
 |                 Type                |           Description            |     Hash IDs       |    FootprintKey    |
