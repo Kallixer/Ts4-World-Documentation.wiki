@@ -43,21 +43,43 @@ Related: [[Footprint]], [[World Landing Strip]]
 					Position:
 					Scale:
 			LotID: ID for specific lot
-			Objects: [List]
+			Objects: [List] (Playable/Interactable Objects)
+				Entry:
+					AccumulatesSnow:
+					DefinitionInstance:
+					FootprintKey: (ResourceKey for Footprint)
+					Orientation:
+					Position:
+					Scale:
+					MinSpecLod: 255
+					ObjectID:
+					ParentID:
+					SlotHash:
+					U1:
 			Objects2: [List]
-			ObjectsNoScript: [List]
+			Objects: [List] (Non-Playable/Non-Interactable Objects)
+				Entry:
+					AccumulatesSnow:
+					DefinitionInstance:
+					FootprintKey: (ResourceKey for Footprint)
+					Orientation:
+					Position:
+					Scale:
+					MinSpecLod: 255
+					ObjectID:
+					ParentID:
+					SlotHash:
+					U1:
 			U1:
 	Version: Resource Version
 
 ---
 ### Types of Locators for Lot:\*\*\*\*\*\*
 
-|          Type          | Description |
-| :--------------------: | :---------: |
-| Spawner_VisitorArrival |             |
-|    Spawner_Visitor     |             |
-
-
+|                 Type                |           Description            |     Hash IDs       |    FootprintKey    |
+| :---------------------------------: | :------------------------------: | :----------------: | :----------------: |
+|       Spawner_VisitorArrival        |      Spawnpoint for Arrival      |  00000000000062B5  |  D1E4927DCBFD4DBA  |
+|           Spawner_Arrival           |   Spawnpoint for Player Arrival  |  00000000000062B2  |  68AD31F2CEF11600  |
 
 ---
 ### Types of Objects2 for Lot:0
@@ -74,7 +96,7 @@ Related: [[Footprint]], [[World Landing Strip]]
 | :---------------------------------: | :------------------------------: | :----------------: | :----------------: |
 |           OceanEntryPoint           | Point where sim can enter ocean  |  0000000000032E57  |  0000000000032E57  |
 |       Spawner_VisitorArrival        |      Spawnpoint for Arrival      |  00000000000062B5  |  D1E4927DCBFD4DBA  |
-|           Spawner_Arrival           |      Spawnpoint for Arrival      |  00000000000062B2  |  68AD31F2CEF11600  |
+|           Spawner_Arrival           |   Spawnpoint for Player Arrival  |  00000000000062B2  |  68AD31F2CEF11600  |
 |           Spawner_Walkby            |      Spawnpoint for walkbys      |  00000000000062B3  |  B5D254556E6E5E05  |
 |         Spawner_RearWalkby          |                                  |  00000000000062B4  |  93C661BEB332679B  |
 | Spawner_Organizations_SecretSociety |                                  |  0000000000039C77  |  9CAA00C1130048D2  |
