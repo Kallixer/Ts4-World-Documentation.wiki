@@ -61,7 +61,7 @@ Related: [[Footprint]], [[World Landing Strip]]
 | GenericWaypoint_01 | Waypoints for walking/bike paths |  0000000000064AC1  |  6383E18C8E9ED3D6  |
 | GenericWaypoint_02 | Waypoints for walking/bike paths |  0000000000064ABD  |  6383E18C8E9ED3D6  |
 | GenericWaypoint_03 | Waypoints for walking/bike paths |  0000000000064ABE  |  6383E18C8E9ED3D6  |
-| GenericWaypoint_04 | Waypoints for walking/bike paths |                    |                    |
+| GenericWaypoint_04 | Waypoints for walking/bike paths |  0000000000064ABF  |  6383E18C8E9ED3D6  |
 | GenericWaypoint_05 | Waypoints for walking/bike paths |  0000000000064AC0  |  6383E18C8E9ED3D6  |
 | GenericWaypoint_06 | Waypoints for walking/bike paths |  0000000000064ACC  |  6383E18C8E9ED3D6  |
 | GenericWaypoint_07 | Waypoints for walking/bike paths |  0000000000064ACD  |  6383E18C8E9ED3D6  |
@@ -70,6 +70,13 @@ Related: [[Footprint]], [[World Landing Strip]]
 | GenericWaypoint_10 | Waypoints for walking/bike paths |  0000000000064AD0  |  6383E18C8E9ED3D6  |
 | GenericWaypoint_11 | Waypoints for walking/bike paths |  0000000000064AD1  |  6383E18C8E9ED3D6  |
 | GenericWaypoint_12 | Waypoints for walking/bike paths |  0000000000064AD2  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_13 | Waypoints for walking/bike paths |  0000000000064AD3  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_14 | Waypoints for walking/bike paths |  0000000000064AD4  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_15 | Waypoints for walking/bike paths |  0000000000064AD5  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_16 | Waypoints for walking/bike paths |  0000000000064AD6  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_17 | Waypoints for walking/bike paths |  0000000000064AD7  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_18 | Waypoints for walking/bike paths |  0000000000064AD8  |  6383E18C8E9ED3D6  |
+
 
 
 ### Types of Locators for Lot:\*\*\*\*\*\*
