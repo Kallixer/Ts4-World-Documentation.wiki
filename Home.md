@@ -17,7 +17,7 @@ All documentation is based on Sims 4 Studio and the data on each page will corre
 |   [[World Manifest Reference]]   |     Ref. to World Manifest     |
 |   [[World Lot Parameter Info]]   |         Some lot data          |
 |      [[World Lot Objects (WLO)]]       |         On-lot objects         |
-|    [[World Lot Architecture]]    |      On-lot architecture       |
+|    [[World Lot Architecture (WLA)]]    |      On-lot architecture       |
 |      [[World Lights Info]]       |         Object lights          |
 |      [[World File Header]]       |        Basic file info         |
 |          [[World Data]]          | Lot placement, off-lot objects |
