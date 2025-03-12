@@ -4,7 +4,7 @@
 
 *Data for different spawnpoints, OceanEntryPoints, Stairs in world etc. Also a list of all lots in the world linking them to a World Laonding Strip*
 
-Related: [[Footprint]], [[World Landing Strip (WOD)]]
+Related: [[Footprint]], [[World Landing Strip]] 
 
 - All lots link to the same World Landing Strip
 
