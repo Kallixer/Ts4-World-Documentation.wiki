@@ -37,3 +37,7 @@
 31. [[Color Blended Terrain]]
 
 ## Non-World Resources
+- [[World Landing Strip]]
+- [[World Manifest]]
+- [[Water Manifest]]
+- [[Terrain KD Tree (Non‐World)]]
