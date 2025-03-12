@@ -9,7 +9,7 @@
 
 ### Data
 	Timelines: [List]
-		WorldTimelineColor: 
+		WorldTimelineColor: [List] (4 entries represent 4 seasons)
 			AmbientColors: [List]
 				Entry:
 					Alpha:
@@ -18,7 +18,7 @@
 					Green:
 					Red:
 					Time:
-			BloomIntensities: [List]
+			BloomIntensities: [List] (only visible when Post-Processing Effects is turned on in-game)
 				Entry:
 					Alpha:
 					Blue:
@@ -26,7 +26,7 @@
 					Green:
 					Red:
 					Time:
-			BloomThresholds: [List]
+			BloomThresholds: [List] (only visible when Post-Processing Effects is turned on in-game)
 				Entry:
 					Alpha:
 					Blue:
@@ -124,7 +124,7 @@
 					Green:
 					Red:
 					Time:
-			PointOfInterestID:
+			PointOfInterestID: (Should be one of these: 00000000, 00010000, 00020000, 00030000)
 			RemapTimeline:
 			ShadowColors: [List]
 				Entry:
