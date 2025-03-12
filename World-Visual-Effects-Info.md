@@ -9,7 +9,7 @@
 			DefinitionInstance:
 			ObjectID:
 			Orientation:
-			Position: Coordinates of effect
+			Position: Coordinates of effect object
 			Scale: Scale of effect object
 			U1:
 			VFXName:
