@@ -204,13 +204,4 @@
 			SunsetTime:
 			UI:
 			Version:
-				Entry:
-					DefinitionInstance:
-					FootprintKey: (ResourceKey for Footprint)
-					Orientation:
-					Position:
-					Scale:
-			LotID: 00000000 (Always for Lot:0)
-			Objects: [List]
-			Objects2: [List] (Holds parameters for off-lot stairs)
 	Version: Resource Version
