@@ -57,7 +57,7 @@ Related: [[Footprint]], [[World Landing Strip]]
 					SlotHash:
 					U1:
 			Objects2: [List]
-			Objects: [List] (Non-Playable/Non-Interactable Objects)
+			ObjectsNoScript: [List] (Non-Playable/Non-Interactable Objects)
 				Entry:
 					AccumulatesSnow:
 					DefinitionInstance:
