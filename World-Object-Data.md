@@ -52,24 +52,24 @@ Related: [[Footprint]], [[World Landing Strip]]
 ---
 ### Types of Locators for Lot:0
 
-|        Type        |           Description            |     Hash IDs       |
-| :----------------: | :------------------------------: | :----------------: |
-|  OceanEntryPoint   | Point where sim can enter ocean  |  0000000000032E57  |
-|   Spawner_Walkby   |      Spawnpoint for walkbys      |  00000000000062B3  |
-| Spawner_RearWalkby |                                  |  00000000000062B4  |
-| GenericWaypoint_00 | Waypoints for walking/bike paths |  0000000000064ABC  |
-| GenericWaypoint_01 | Waypoints for walking/bike paths |  0000000000064AC1  |
-| GenericWaypoint_02 | Waypoints for walking/bike paths |  0000000000064ABD  |
-| GenericWaypoint_03 | Waypoints for walking/bike paths |  0000000000064ABE  |
-| GenericWaypoint_04 | Waypoints for walking/bike paths |                    |
-| GenericWaypoint_05 | Waypoints for walking/bike paths |  0000000000064AC0  |
-| GenericWaypoint_06 | Waypoints for walking/bike paths |  0000000000064ACC  |
-| GenericWaypoint_07 | Waypoints for walking/bike paths |  0000000000064ACD  |
-| GenericWaypoint_08 | Waypoints for walking/bike paths |  0000000000064ACE  |
-| GenericWaypoint_09 | Waypoints for walking/bike paths |  0000000000064ACF  |
-| GenericWaypoint_10 | Waypoints for walking/bike paths |  0000000000064AD0  |
-| GenericWaypoint_11 | Waypoints for walking/bike paths |  0000000000064AD1  |
-| GenericWaypoint_12 | Waypoints for walking/bike paths |  0000000000064AD2  |
+|        Type        |           Description            |     Hash IDs       |    FootprintKey    |
+| :----------------: | :------------------------------: | :----------------: | :----------------: |
+|  OceanEntryPoint   | Point where sim can enter ocean  |  0000000000032E57  |  0000000000032E57  |
+|   Spawner_Walkby   |      Spawnpoint for walkbys      |  00000000000062B3  |  B5D254556E6E5E05  |
+| Spawner_RearWalkby |                                  |  00000000000062B4  |  93C661BEB332679B  |
+| GenericWaypoint_00 | Waypoints for walking/bike paths |  0000000000064ABC  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_01 | Waypoints for walking/bike paths |  0000000000064AC1  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_02 | Waypoints for walking/bike paths |  0000000000064ABD  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_03 | Waypoints for walking/bike paths |  0000000000064ABE  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_04 | Waypoints for walking/bike paths |                    |                    |
+| GenericWaypoint_05 | Waypoints for walking/bike paths |  0000000000064AC0  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_06 | Waypoints for walking/bike paths |  0000000000064ACC  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_07 | Waypoints for walking/bike paths |  0000000000064ACD  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_08 | Waypoints for walking/bike paths |  0000000000064ACE  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_09 | Waypoints for walking/bike paths |  0000000000064ACF  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_10 | Waypoints for walking/bike paths |  0000000000064AD0  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_11 | Waypoints for walking/bike paths |  0000000000064AD1  |  6383E18C8E9ED3D6  |
+| GenericWaypoint_12 | Waypoints for walking/bike paths |  0000000000064AD2  |  6383E18C8E9ED3D6  |
 
 
 ### Types of Locators for Lot:\*\*\*\*\*\*
