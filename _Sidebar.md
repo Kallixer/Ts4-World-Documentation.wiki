@@ -1,5 +1,6 @@
 ## General
 - [[Home]]
+- [[Important Notes]]
 - [[Resource Relations]]
 
 ## World Resources
