@@ -1,3 +1,4 @@
+> **Type:** 0x1709627D
 
 Related; [[Terrain KD Tree (Non-World)]]
 
