@@ -4,7 +4,6 @@
 
 Related: [[Water Manifest]]
 
----
 ### Data
 	Version: Resource Version
 	WaterManifestResource: (ResourceKey for Water Manifest)
