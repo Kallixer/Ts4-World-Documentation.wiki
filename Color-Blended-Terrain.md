@@ -1,6 +1,7 @@
 > **Type:** 0xAEE860E4
 
 Related; [[DST Image]]
+Holds the Instance IDs of the terrain textures.
 
 ---
 ### Data
