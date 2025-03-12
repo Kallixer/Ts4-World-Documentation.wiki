@@ -1,6 +1,6 @@
 > **Type:** 0xC0084996
 
-*World file reference to World Landing Strip for Camera Control*
+*World file reference to World Landing Strip for Camera Control.*
 
 Related; [[World Landing Strip]] 
 
