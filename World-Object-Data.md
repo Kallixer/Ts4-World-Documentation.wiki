@@ -2,7 +2,7 @@
 
 > Contains: LotID
 
-*Data for different spawnpoints, OceanEntryPoints, Stairs in world etc. Also a list of all lots in the world linking them to a World Laonding Strip*
+*Data for different spawnpoints, OceanEntryPoints, Stairs in world etc. Also a list of all lots in the world linking them to a World Landing Strip*
 
 Related: [[Footprint]], [[World Landing Strip]] 
 
@@ -50,6 +50,16 @@ Related: [[Footprint]], [[World Landing Strip]]
 	Version: Resource Version
 
 ---
+### Types of Locators for Lot:\*\*\*\*\*\*
+
+|          Type          | Description |
+| :--------------------: | :---------: |
+| Spawner_VisitorArrival |             |
+|    Spawner_Visitor     |             |
+
+
+
+---
 ### Types of Locators for Lot:0
 
 |        Type        |           Description            |     Hash IDs       |    FootprintKey    |
@@ -76,12 +86,3 @@ Related: [[Footprint]], [[World Landing Strip]]
 | GenericWaypoint_16 | Waypoints for walking/bike paths |  0000000000064AD6  |  6383E18C8E9ED3D6  |
 | GenericWaypoint_17 | Waypoints for walking/bike paths |  0000000000064AD7  |  6383E18C8E9ED3D6  |
 | GenericWaypoint_18 | Waypoints for walking/bike paths |  0000000000064AD8  |  6383E18C8E9ED3D6  |
-
-
-
-### Types of Locators for Lot:\*\*\*\*\*\*
-
-|          Type          | Description |
-| :--------------------: | :---------: |
-| Spawner_VisitorArrival |             |
-|    Spawner_Visitor     |             |
