@@ -1,5 +1,7 @@
 > **Type:** 0x78C8BCE4
 
+*Contains a list of Roads used for the world.*
+
 Related; [[Terrain KD Tree (Non‐World)]]
 
 ### Data
