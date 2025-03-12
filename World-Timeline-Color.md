@@ -3,9 +3,7 @@
 *World day/night light color data*
 
 ---
-### Data
-	Timelines: [List]
-	Version: Resource Version
+
 
 ### Data
 	Timelines: [List]
