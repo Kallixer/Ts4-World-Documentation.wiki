@@ -64,7 +64,7 @@ Related: [[Footprint]], [[World Landing Strip]]
 
 |                 Type                |           Description            |     Hash IDs       |    FootprintKey    |
 | :---------------------------------: | :------------------------------: | :----------------: | :----------------: |
-|           WB_stairArch_01           |  Staircase Identifier for Sims   |  0000000000038896  |  3F6D069932E62E79  |
+|           WB_stairArch_01           |  Staircase Entry Point for Sims  |  0000000000038896  |  3F6D069932E62E79  |
 
 
 
@@ -73,9 +73,16 @@ Related: [[Footprint]], [[World Landing Strip]]
 |                 Type                |           Description            |     Hash IDs       |    FootprintKey    |
 | :---------------------------------: | :------------------------------: | :----------------: | :----------------: |
 |           OceanEntryPoint           | Point where sim can enter ocean  |  0000000000032E57  |  0000000000032E57  |
+|       Spawner_VisitorArrival        |      Spawnpoint for Arrival      |  00000000000062B5  |  D1E4927DCBFD4DBA  |
+|           Spawner_Arrival           |      Spawnpoint for Arrival      |  00000000000062B2  |  68AD31F2CEF11600  |
 |           Spawner_Walkby            |      Spawnpoint for walkbys      |  00000000000062B3  |  B5D254556E6E5E05  |
 |         Spawner_RearWalkby          |                                  |  00000000000062B4  |  93C661BEB332679B  |
 | Spawner_Organizations_SecretSociety |                                  |  0000000000039C77  |  9CAA00C1130048D2  |
+|   Spawner_Walkby_SportsShellEP08    |                                  |  000000000003924B  |  B5D254556E6E5E05  |
+|   Spawner_Organizations_ArtsPark    |                                  |  0000000000039D1D  |  9CAA00C1130048D2  |
+|   Spawner_Organizations_ArtsQuad    |                                  |  0000000000039C6E  |  9CAA00C1130048D2  |
+|  Spawner_Organizations_ScienceQuad  |                                  |  0000000000039C75  |  9CAA00C1130048D2  |
+|      Spawner_EP18World_ShadyNPC     |                                  |  000000000006C356  |  9CAA00C1130048D2  |
 |         GenericWaypoint_00          | Waypoints for walking/bike paths |  0000000000064ABC  |  6383E18C8E9ED3D6  |
 |         GenericWaypoint_01          | Waypoints for walking/bike paths |  0000000000064AC1  |  6383E18C8E9ED3D6  |
 |         GenericWaypoint_02          | Waypoints for walking/bike paths |  0000000000064ABD  |  6383E18C8E9ED3D6  |
@@ -128,3 +135,21 @@ Related: [[Footprint]], [[World Landing Strip]]
 |         groupWalkingTrail_30        |   Waypoints for walking paths    |  00000000000515E9  |  6383E18C8E9ED3D6  |
 |         groupWalkingTrail_31        |   Waypoints for walking paths    |  00000000000515EA  |  6383E18C8E9ED3D6  |
 |         groupWalkingTrail_32        |   Waypoints for walking paths    |  00000000000515EB  |  6383E18C8E9ED3D6  |
+|            hikingTrail_00           |    Waypoints for hiking paths    |  000000000003D50A  |  6383E18C8E9ED3D6  |
+|            hikingTrail_01           |    Waypoints for hiking paths    |  000000000003D51C  |  6383E18C8E9ED3D6  |
+|            hikingTrail_02           |    Waypoints for hiking paths    |  000000000003D51D  |  6383E18C8E9ED3D6  |
+|            hikingTrail_03           |    Waypoints for hiking paths    |  000000000003D51E  |  6383E18C8E9ED3D6  |
+|            hikingTrail_04           |    Waypoints for hiking paths    |  000000000003D51F  |  6383E18C8E9ED3D6  |
+|            hikingTrail_05           |    Waypoints for hiking paths    |  000000000003D520  |  6383E18C8E9ED3D6  |
+|            hikingTrail_06           |    Waypoints for hiking paths    |  000000000003D521  |  6383E18C8E9ED3D6  |
+|            hikingTrail_07           |    Waypoints for hiking paths    |  000000000003D522  |  6383E18C8E9ED3D6  |
+|            hikingTrail_08           |    Waypoints for hiking paths    |  000000000003D523  |  6383E18C8E9ED3D6  |
+|            hikingTrail_09           |    Waypoints for hiking paths    |  000000000003D524  |  6383E18C8E9ED3D6  |
+|            hikingTrail_10           |    Waypoints for hiking paths    |  000000000003D525  |  6383E18C8E9ED3D6  |
+|      hikingTrail_12_CaveStatue      |                                  |  000000000003D722  |  6383E18C8E9ED3D6  |
+|        hikingTrail_CaveShrine       |                                  |  000000000003ECCB  |  6383E18C8E9ED3D6  |
+|      hikingTrail_11_NaturalAre      |                                  |  000000000003D721  |  6383E18C8E9ED3D6  |
+|     hikingTrail_13_MountainTemple   |                                  |  000000000003D723  |  6383E18C8E9ED3D6  |
+|         hikingTrail_Cemetery        |                                  |  000000000003ECD3  |  6383E18C8E9ED3D6  |
+|       hikingTrail_BambooForest      |                                  |  000000000003ECD2  |  6383E18C8E9ED3D6  |
+|          hikingTrail_Shrine         |                                  |  000000000003ECCE  |  6383E18C8E9ED3D6  |
