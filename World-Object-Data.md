@@ -53,7 +53,7 @@ Related: [[Footprint]], [[World Landing Strip]]
 ### Types of Locators for Lot:0
 
 |        Type        |           Description            |     Hash IDs       |
-| :----------------: | :------------------------------: |                    |
+| :----------------: | :------------------------------: | :----------------: |
 |  OceanEntryPoint   | Point where sim can enter ocean  |  0000000000032E57  |
 |   Spawner_Walkby   |      Spawnpoint for walkbys      |  00000000000062B3  |
 | Spawner_RearWalkby |                                  |  00000000000062B4  |
