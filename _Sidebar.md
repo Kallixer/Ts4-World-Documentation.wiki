@@ -1,6 +1,6 @@
 ## General
 - [[Home]]
-- [[World File Breakdown]]
+- [[Resource Relations]]
 
 ## World Resources
 1. [[World Water Manifest]]
