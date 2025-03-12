@@ -1,5 +1,7 @@
 > **Type:** 0x78C8BCE4
 
+Related; [[Terrain KD Tree (Non-World)]]
+
 ### Data
 	Models: [List]
 		Entry: (ResourceKey for Model)
