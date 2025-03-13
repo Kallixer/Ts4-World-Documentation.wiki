@@ -2,7 +2,6 @@
 
 *Texture Data appearing in the Skybox*
 
----
 ### Data
 	Sets: [List]
 		Entry:
