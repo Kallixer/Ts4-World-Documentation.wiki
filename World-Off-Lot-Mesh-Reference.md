@@ -4,7 +4,6 @@
 
 Related: [[World Off Lot Mesh]]
 
----
 ### Data
 	LotFootprint:
 		(ResourceKey pointing towards Type: World Off Lot Mesh)
