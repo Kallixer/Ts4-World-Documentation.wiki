@@ -4,7 +4,6 @@
 
 Related: [[World Manifest]]
 
----
 ### Data
 	Version: Resource Version
 	WorldManifestKey: (Resourcekey for World Manifest)
