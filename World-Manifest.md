@@ -2,7 +2,7 @@
 
 *Contains a list of Roads used for the world.*
 
-Related; [[Terrain KD Tree (Non‐World)]]
+Related; [[Terrain KD Tree]]
 
 ### Data
 	Models: [List]
