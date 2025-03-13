@@ -1,6 +1,6 @@
 > **Type:** 0x12952634
 
-*Contains all architectural elements of a lot on a lot. This means all non-object parts like walls and roofs.*
+*Contains all architectural elements on a lot. This means all non-object parts like walls and roofs.*
 - This is not a direct translation of what in game appears on an *unfurnished lot* as vegetation, columns etc still are considered objects by the game.
 	- Stairs are however a hybrid-object and exists both as an object in WLO and in StairsData in WLA. They're connected via the ObjectID here in WLA.
 - Is the "sister" file to World Lot Objects
