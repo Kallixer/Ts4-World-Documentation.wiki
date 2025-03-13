@@ -5,7 +5,6 @@
 - As this a 3D model, its data is not meant to be edited directly (in S4S), but rather a 3D editor
 - Is mostly a direct copy of the Terrain Mesh
 
----
 ### Data
 	Bounds:
 		Max:
