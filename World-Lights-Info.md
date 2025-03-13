@@ -2,7 +2,6 @@
 
 *World Light placements/data.*
 
----
 ### Data
 	Items:
 		Entry:
