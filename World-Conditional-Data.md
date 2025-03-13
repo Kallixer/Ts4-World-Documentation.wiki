@@ -3,7 +3,6 @@
 *Off lot objects placed based on conditions (mostly seasons food stands, festivals etc.)*
 
 
----
 ### Data
 	Layers: [List]
 		Entry:
