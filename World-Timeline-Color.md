@@ -2,7 +2,6 @@
 
 *World day/night light color data*
 
----
 
 
 ### Data
