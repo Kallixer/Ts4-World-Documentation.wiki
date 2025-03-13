@@ -14,7 +14,7 @@ Right now it is fairly empty with exceptions and will be filled in along the way
 |     [[World Timeline Color]]     |          World light           |
 |      [[World Spawner Info]]      |      List of spawnpoints       |
 | [[World Off Lot Mesh Reference]] |   Ref. to World Off Lot Mesh   |
-|      [[World Object Data]]       |      Spawnpoints, routing      |
+|      [[World Object Data]]       |      Spawnpoints, routing, off-lot objects      |
 |   [[World Manifest Reference]]   |     Ref. to World Manifest     |
 |   [[World Lot Parameter Info]]   |         Some lot data          |
 |      [[World Lot Objects (WLO)]]       |         On-lot objects         |
