@@ -4,7 +4,6 @@
 
 *Holds a list of LotIDs present in the world. Each Items \[List] entry represents a lot in the world*
 
----
 ### Data
 	Items: [List]
 		Entry:
