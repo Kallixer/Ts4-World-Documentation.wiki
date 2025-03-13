@@ -3,7 +3,6 @@
 
 - Known to slow down world loading when removed from .world
 
----
 ### Data
 	F1:
 	F2:
