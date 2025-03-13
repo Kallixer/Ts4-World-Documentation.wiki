@@ -2,7 +2,6 @@
 
 *Basic terrain size info*
 
----
 ### Data
 	S1:
 	U1:
