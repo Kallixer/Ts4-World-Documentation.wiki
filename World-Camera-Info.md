@@ -2,7 +2,6 @@
 
 *Basic camera info*
 
----
 ### Data
 	F1:
 	F2:
