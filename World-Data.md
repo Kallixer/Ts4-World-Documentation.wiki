@@ -2,7 +2,6 @@
 
 *Lot placements/rotations, Off lot non-usable object data, placement/rotation (trees, streetlights etc).*
 
----
 ### Data
 	ObjectsManagers: [List]
 		ObjectManagerLotData: (Lot Parameters)
