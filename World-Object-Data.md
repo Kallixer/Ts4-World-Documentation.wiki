@@ -8,7 +8,6 @@ Related: [[Footprint]], [[World Landing Strip]]
 
 - All lots link to the same World Landing Strip
 
----
 ### Data
 	Lots: [List]
 		Lot:0: (Always present)
