@@ -23,7 +23,7 @@ Right now it is fairly empty with exceptions and will be filled in along the way
 |      [[World File Header]]       |        Basic file info         |
 |          [[World Data]]          | Lot placement, off-lot objects |
 |    [[World Conditional Data]]    |  Conditional off-lot objects   |
-|   [[World Color Timeline Map]]   |               -                |
+|   [[World Color Timeline Map]]   | Data for Day/Night Sky Colors  |
 |      [[World Camera Mesh]]       |               -                |
 |      [[World Camera Info]]       |               -                |
 |       [[Water Mask List]]        |               -                |
