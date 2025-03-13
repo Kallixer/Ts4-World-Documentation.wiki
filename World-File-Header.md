@@ -2,7 +2,6 @@
 
 *Basic info about the world.*
 
----
 ### Data
 	B1:
 	U1:
