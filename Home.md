@@ -11,7 +11,7 @@ Right now it is fairly empty with exceptions and will be filled in along the way
 | :--------------------------: | :----------------------------: |
 |     [[World Water Manifest]]     |     Ref. to Water Manifest     |
 |  [[World Visual Effects Info]]   |         Visual effects         |
-|     [[World Timeline Color]]     |          World light           |
+|     [[World Timeline Color]]     | Data for Day/Night Sky Color   |
 |      [[World Spawner Info]]      |      List of spawnpoints       |
 | [[World Off Lot Mesh Reference]] |   Ref. to World Off Lot Mesh   |
 |      [[World Object Data]]       |      Spawnpoints, routing, off-lot objects      |
@@ -21,9 +21,9 @@ Right now it is fairly empty with exceptions and will be filled in along the way
 |    [[World Lot Architecture (WLA)]]    |      On-lot architecture       |
 |      [[World Lights Info]]       |         Object lights          |
 |      [[World File Header]]       |        Basic file info         |
-|          [[World Data]]          | Lot placement, off-lot objects |
+|          [[World Data]]          | Lot placement, rotation, size, off-lot objects |
 |    [[World Conditional Data]]    |  Conditional off-lot objects   |
-|   [[World Color Timeline Map]]   | Data for Day/Night Sky Colors  |
+|   [[World Color Timeline Map]]   |                                |
 |      [[World Camera Mesh]]       |               -                |
 |      [[World Camera Info]]       |               -                |
 |       [[Water Mask List]]        |               -                |
