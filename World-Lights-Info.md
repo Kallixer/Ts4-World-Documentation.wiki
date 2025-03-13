@@ -21,3 +21,11 @@
 			U1:
 			U4:
 			U5:
+
+---
+### Types of Light Definitions 
+
+|                 Type                |     Hash IDs       |
+| :---------------------------------: | :----------------: |
+|            gizmoSpotLight           |  0000000000000D24  |
+|           gizmoPointLight           |  0000000000000D23  |
