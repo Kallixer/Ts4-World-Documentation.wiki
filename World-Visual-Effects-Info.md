@@ -6,11 +6,11 @@
 ### Data
 	Items: [List]
 		Entry:
-			DefinitionInstance:
-			ObjectID:
+			DefinitionInstance: (00000000000016B4)
+			ObjectID: (FNV64 Hexadecimal)
 			Orientation:
 			Position: Coordinates of effect object
 			Scale: Scale of effect object
 			U1:
-			VFXName:
-			VFXNameHash:
+			VFXName: (Only need to add the Name and S4S will automatically ad the NameHash)
+			VFXNameHash: (Only need to add the Hash and S4S will automatically ad the Name)
