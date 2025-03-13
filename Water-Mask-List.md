@@ -4,7 +4,6 @@
 
 Related; [[DST Image]], [[Queryable World Mask Manifest]], [[Water Mask]], [[Queryable World Mask]]
 
----
 ### Data
 	Version: Resource Version
 	WaterMasks: [List]
