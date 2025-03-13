@@ -4,7 +4,6 @@
 
 *Some parameters for all the lots in the world.*
 
----
 ### Data
 	Parameters: [List]
 		Entry:
