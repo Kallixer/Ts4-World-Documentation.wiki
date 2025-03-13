@@ -4,7 +4,6 @@
 - Should not be confused with Terrain KD Tree which is a *invisible* "representation" of the Terrain Mesh which Sims route on and the Camera rests on.
 - As this a 3D model, its data is not meant to be edited directly (in S4S), but rather a 3D editor
 
----
 ### Data
 	Bounds:
 		MaxX:
