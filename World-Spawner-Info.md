@@ -5,5 +5,3 @@
 ### Data
 	Items: [List]
 		(Every entry contains data related to spawnpoints)
-
----
