@@ -4,7 +4,6 @@
 
 - Related; [[World Object Data]]
 
----
 ### Data
 	LinkVersion:
 	MaxHeight:
