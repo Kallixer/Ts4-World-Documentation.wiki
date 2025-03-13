@@ -4,7 +4,6 @@ Related; [[DST Image]]
 
 Holds the Instance IDs of the terrain textures.
 
----
 ### Data
 	Textures: [List]
 		Entry: (ResourceKey for DST Image)
