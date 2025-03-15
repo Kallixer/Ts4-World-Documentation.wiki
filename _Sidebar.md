@@ -40,3 +40,4 @@
 - [[World Landing Strip]]
 - [[World Manifest]]
 - [[Water Manifest]]
+- [[World Map]]
