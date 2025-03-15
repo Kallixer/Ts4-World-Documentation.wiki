@@ -1,11 +1,10 @@
-## General Info
 ⚠️ This is and will continue to be a very WIP documentation of the World file in The Sims 4. ⚠️
 
 World modding is a very uncharted area and lacks documentation, for which this page hopfully should fill in some things.\
 The documentation structure is based on Sims 4 Studio and the data on each page will correlate with the Data tab for that resource in Sims 4 Studio.
 Right now it is fairly empty with exceptions and will be filled in along the way.
 
-
+## Index
 
 |         **Resource**         |        **Description**         |
 | :--------------------------: | :----------------------------: |
