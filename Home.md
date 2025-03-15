@@ -4,7 +4,7 @@ World modding is a very uncharted area and lacks documentation, for which this p
 The documentation structure is based on Sims 4 Studio and the data on each page will correlate with the Data tab for that resource in Sims 4 Studio.
 Right now it is fairly empty with exceptions and will be filled in along the way.
 
-## Index
+## Resource Index
 
 |         **Resource**         |        **Description**         |
 | :--------------------------: | :----------------------------: |
