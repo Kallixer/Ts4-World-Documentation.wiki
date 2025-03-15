@@ -39,3 +39,7 @@ Right now it is fairly empty with exceptions and will be filled in along the way
 |   [[Lot Footprint Reference]]    |  Ref. to World Landing Strip   |
 |          [[DST Image]]           |     World terrain texture      |
 |    [[Color Blended Terrain]]     |               -                |
+| [[World Landing Strip]] |   Routable area mapping   |
+|   [[World Manifest]]    | Non-terrain ground meshes |
+|   [[Water Manifest]]    |                           |
+|      [[World Map]]      |                           |
