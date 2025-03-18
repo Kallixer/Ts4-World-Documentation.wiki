@@ -57,7 +57,9 @@ Contains the ObjectManagerID which is the LotID
 
 ### Lot Size
 
-Numbers are in Hexadecimal Format. The standard biggest EA Lot is 64*64, however the game can handle bigger Lots.
+* Numbers are in Hexadecimal Format. The standard biggest EA Lot is 64*64, however the game can handle bigger Lots.
+* Making lots smaller will result in holes in the world as the terrain around has a cutout for the lot.
+* Making lots intersect will cause issues with clicking on the ground (where they intersect you will always get the option to travel to the other lot)
 
 Standard EA Lot Sizes in Hexadecimal (_Not all lot sizes are mentioned, you can have any._)
 
