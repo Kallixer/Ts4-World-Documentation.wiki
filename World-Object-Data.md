@@ -2,11 +2,13 @@
 
 > Contains: LotID
 
-*Data for different spawnpoints, OceanEntryPoints, Stairs in world etc. Also a list of all lots in the world linking them to a World Landing Strip*
+*Data for different spawnpoints, OceanEntryPoints, Stairs, in world etc. Also a list of all lots and objects in the world linking them to a World Landing Strip*
 
 Related: [[Footprint]], [[World Landing Strip]] 
 
-- All lots link to the same World Landing Strip
+| Table of Contents |            |            |            |
+| :---------------: | :-------:  | :--------: | :-------:  |
+| [Data](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#data) | [Locators for Lot:*****](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot) | [Objects2 for Lot:0](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-objects2-for-lot0) | [Locators for Lot:0](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | 
 
 ### Data
 	Lots: [List]
