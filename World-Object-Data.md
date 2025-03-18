@@ -103,8 +103,8 @@ Related: [[Footprint]], [[World Landing Strip]]
 |   Spawner_Organizations_ArtsPark    |                                  |  0000000000039D1D  |  9CAA00C1130048D2  | EP08  |
 |   Spawner_Organizations_ArtsQuad    |                                  |  0000000000039C6E  |  9CAA00C1130048D2  | EP08  |
 |  Spawner_Organizations_ScienceQuad  |                                  |  0000000000039C75  |  9CAA00C1130048D2  | EP08 |
-|    Spawner_CottageWorld_Foxhole     |                                  |  00000000000452E0  |  9CAA00C1130048D2  | EP |
-|  Spawner_CottageWorld_CritterTender |                                  |  00000000000452E1  |  9CAA00C1130048D2  | EP  |
+|    Spawner_CottageWorld_Foxhole     |                                  |  00000000000452E0  |  9CAA00C1130048D2  | EP 11|
+|  Spawner_CottageWorld_CritterTender |                                  |  00000000000452E1  |  9CAA00C1130048D2  | EP 11 |
 |            Spawner_Pier             |                                  |  000000000004FA0E  |  9CAA00C1130048D2  | EP12 |
 |       spawner_Walkby_Shell_01       |                                  |  0000000000051080  |  9CAA00C1130048D2  |     Base Game    |
 |      Spawner_EP18World_ShadyNPC     |                                  |  000000000006C356  |  9CAA00C1130048D2  | EP18  |
