@@ -93,11 +93,11 @@ Related: [[Footprint]], [[World Landing Strip]]
 
 |                 Type                |           Description            |     Hash IDs       |    FootprintKey    | Pack  |
 | :---------------------------------: | :------------------------------: | :----------------: | :----------------: | :---: |
-|           OceanEntryPoint           | Point where sim can enter ocean  |  0000000000032E57  |  0000000000032E57  |     Base Game    |
-|       Spawner_VisitorArrival        |      Spawnpoint for Arrival      |  00000000000062B5  |  D1E4927DCBFD4DBA  |     Base Game    |
-|           Spawner_Arrival           |   Spawnpoint for Player Arrival  |  00000000000062B2  |  68AD31F2CEF11600  |     Base Game    |
-|           Spawner_Walkby            |      Spawnpoint for walkbys      |  00000000000062B3  |  B5D254556E6E5E05  |     Base Game    |
-|         Spawner_RearWalkby          |                                  |  00000000000062B4  |  93C661BEB332679B  |     Base Game    |
+|           OceanEntryPoint           | Point where sim can enter ocean  |  0000000000032E57  |  0000000000032E57  |     BG    |
+|       Spawner_VisitorArrival        |      Spawnpoint for Arrival      |  00000000000062B5  |  D1E4927DCBFD4DBA  |     BG       |
+|           Spawner_Arrival           |   Spawnpoint for Player Arrival  |  00000000000062B2  |  68AD31F2CEF11600  |     BG      |
+|           Spawner_Walkby            |      Spawnpoint for walkbys      |  00000000000062B3  |  B5D254556E6E5E05  |     BG       |
+|         Spawner_RearWalkby          |                                  |  00000000000062B4  |  93C661BEB332679B  |     BG       |
 | Spawner_Organizations_SecretSociety |                                  |  0000000000039C77  |  9CAA00C1130048D2  | EP08 |
 |   Spawner_Walkby_SportsShellEP08    |                                  |  000000000003924B  |  B5D254556E6E5E05  | EP08  |
 |   Spawner_Organizations_ArtsPark    |                                  |  0000000000039D1D  |  9CAA00C1130048D2  | EP08  |
@@ -106,7 +106,7 @@ Related: [[Footprint]], [[World Landing Strip]]
 |    Spawner_CottageWorld_Foxhole     |                                  |  00000000000452E0  |  9CAA00C1130048D2  | EP 11|
 |  Spawner_CottageWorld_CritterTender |                                  |  00000000000452E1  |  9CAA00C1130048D2  | EP 11 |
 |            Spawner_Pier             |                                  |  000000000004FA0E  |  9CAA00C1130048D2  | EP12 |
-|       spawner_Walkby_Shell_01       |                                  |  0000000000051080  |  9CAA00C1130048D2  |     Base Game    |
+|       spawner_Walkby_Shell_01       |                                  |  0000000000051080  |  9CAA00C1130048D2  |     BG        |
 |      Spawner_EP18World_ShadyNPC     |                                  |  000000000006C356  |  9CAA00C1130048D2  | EP18  |
 |         Spawner_MagicPortal         |                                  |  00000000000379EE  |  68AD31F2CEF11600  | GP08  |
 |   Spawner_Batuu_Patrol_FirstOrder   |                                  |  000000000003D05E  |  9CAA00C1130048D2  | GP09 |
@@ -121,25 +121,25 @@ Related: [[Footprint]], [[World Landing Strip]]
 |       Spawner_Batuu_Dwelling        |                                  |  000000000003C6C6  |  9CAA00C1130048D2  | GP09  |
 |       Spawner_WolfTown_Greg         |                                  |  000000000004C532  |  9CAA00C1130048D2  | GP12  |
 |     communityBoardObjectLocator     |                                  |  000000000005858C  |  6383E18C8E9ED3D6  | EP14 |
-|         GenericWaypoint_00          | Waypoints for walking/bike paths |  0000000000064ABC  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_01          | Waypoints for walking/bike paths |  0000000000064AC1  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_02          | Waypoints for walking/bike paths |  0000000000064ABD  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_03          | Waypoints for walking/bike paths |  0000000000064ABE  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_04          | Waypoints for walking/bike paths |  0000000000064ABF  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_05          | Waypoints for walking/bike paths |  0000000000064AC0  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_06          | Waypoints for walking/bike paths |  0000000000064ACC  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_07          | Waypoints for walking/bike paths |  0000000000064ACD  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_08          | Waypoints for walking/bike paths |  0000000000064ACE  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_09          | Waypoints for walking/bike paths |  0000000000064ACF  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_10          | Waypoints for walking/bike paths |  0000000000064AD0  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_11          | Waypoints for walking/bike paths |  0000000000064AD1  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_12          | Waypoints for walking/bike paths |  0000000000064AD2  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_13          | Waypoints for walking/bike paths |  0000000000064AD3  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_14          | Waypoints for walking/bike paths |  0000000000064AD4  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_15          | Waypoints for walking/bike paths |  0000000000064AD5  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_16          | Waypoints for walking/bike paths |  0000000000064AD6  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_17          | Waypoints for walking/bike paths |  0000000000064AD7  |  6383E18C8E9ED3D6  |     Base Game    |
-|         GenericWaypoint_18          | Waypoints for walking/bike paths |  0000000000064AD8  |  6383E18C8E9ED3D6  |     Base Game    |
+|         GenericWaypoint_00          | Waypoints for walking/bike paths |  0000000000064ABC  |  6383E18C8E9ED3D6  |     BG        |
+|         GenericWaypoint_01          | Waypoints for walking/bike paths |  0000000000064AC1  |  6383E18C8E9ED3D6  |   BG       |
+|         GenericWaypoint_02          | Waypoints for walking/bike paths |  0000000000064ABD  |  6383E18C8E9ED3D6  |    BG       |
+|         GenericWaypoint_03          | Waypoints for walking/bike paths |  0000000000064ABE  |  6383E18C8E9ED3D6  |   BG        |
+|         GenericWaypoint_04          | Waypoints for walking/bike paths |  0000000000064ABF  |  6383E18C8E9ED3D6  |     BG        |
+|         GenericWaypoint_05          | Waypoints for walking/bike paths |  0000000000064AC0  |  6383E18C8E9ED3D6  |     BG      |
+|         GenericWaypoint_06          | Waypoints for walking/bike paths |  0000000000064ACC  |  6383E18C8E9ED3D6  |    BG       |
+|         GenericWaypoint_07          | Waypoints for walking/bike paths |  0000000000064ACD  |  6383E18C8E9ED3D6  |     BG       |
+|         GenericWaypoint_08          | Waypoints for walking/bike paths |  0000000000064ACE  |  6383E18C8E9ED3D6  |    BG       |
+|         GenericWaypoint_09          | Waypoints for walking/bike paths |  0000000000064ACF  |  6383E18C8E9ED3D6  |     BG        |
+|         GenericWaypoint_10          | Waypoints for walking/bike paths |  0000000000064AD0  |  6383E18C8E9ED3D6  |    BG       |
+|         GenericWaypoint_11          | Waypoints for walking/bike paths |  0000000000064AD1  |  6383E18C8E9ED3D6  |    BG       |
+|         GenericWaypoint_12          | Waypoints for walking/bike paths |  0000000000064AD2  |  6383E18C8E9ED3D6  |     BG       |
+|         GenericWaypoint_13          | Waypoints for walking/bike paths |  0000000000064AD3  |  6383E18C8E9ED3D6  |    BG       |
+|         GenericWaypoint_14          | Waypoints for walking/bike paths |  0000000000064AD4  |  6383E18C8E9ED3D6  |    BG        |
+|         GenericWaypoint_15          | Waypoints for walking/bike paths |  0000000000064AD5  |  6383E18C8E9ED3D6  |   BG       |
+|         GenericWaypoint_16          | Waypoints for walking/bike paths |  0000000000064AD6  |  6383E18C8E9ED3D6  |     BG      |
+|         GenericWaypoint_17          | Waypoints for walking/bike paths |  0000000000064AD7  |  6383E18C8E9ED3D6  |     BG       |
+|         GenericWaypoint_18          | Waypoints for walking/bike paths |  0000000000064AD8  |  6383E18C8E9ED3D6  |     BG        |
 |     groupWalkingTrail_00_start01    | Starting Point for walking paths |  000000000005150A  |  6383E18C8E9ED3D6  | EP13  |
 |         groupWalkingTrail_01        |   Waypoints for walking paths    |  000000000005150B  |  6383E18C8E9ED3D6  |  EP13  |
 |         groupWalkingTrail_02        |   Waypoints for walking paths    |  000000000005150C  |  6383E18C8E9ED3D6  |  EP13  |
