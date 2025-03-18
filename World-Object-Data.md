@@ -6,11 +6,15 @@
 
 Related: [[Footprint]], [[World Landing Strip]] 
 
-| Table of Contents |            |            |            |
-| :---------------: | :-------:  | :--------: | :-------:  |
-| [Data](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#data) | [Locators for Lot:*****](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot) | [Objects2 for Lot:0](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-objects2-for-lot0) | [Locators for Lot:0](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | 
+| Table of Contents |            |            |            |            |            |
+| :---------------: | :-------:  | :--------: | :-------:  | :-------:  | :-------:  |
+| [Data](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#data) | [Locators for Lot:*****](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot) | [Objects for Lot:*****](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#function-of-values-for-objects-in-lot) | [ObjectsNoScript for Lot:*****](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#function-of-values-for-objectsnoscript-in-lot) | [Objects2 for Lot:0](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-objects2-for-lot0) | [Locators for Lot:0](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | 
 
-### Data
+
+---
+
+
+## Data
 	Lots: [List]
 		Lot:0: (Always present)
 			FootprintKey: (ResourceKey, always empty in Lot:0)
@@ -75,6 +79,9 @@ Related: [[Footprint]], [[World Landing Strip]]
 	Version: Resource Version
 
 ---
+
+## Lot:\*\*\*\*\*\*
+
 ### Types of Locators for Lot:\*\*\*\*\*\*
 
 |                 Type                |           Description            |     Hash IDs       |    FootprintKey    |
@@ -118,6 +125,9 @@ Related: [[Footprint]], [[World Landing Strip]]
 |       Slot         |           Slot Hash          | Example: Chairs need the Sloth Hash of the Parent Object: Table |
 
 ---
+
+## Lot:0
+
 ### Types of Objects2 for Lot:0
 
 |                 Type                |           Description            |     Hash IDs       |    FootprintKey    |
@@ -140,10 +150,10 @@ Related: [[Footprint]], [[World Landing Strip]]
 |   Spawner_Organizations_ArtsPark    |                                  |  0000000000039D1D  |  9CAA00C1130048D2  | EP08  |
 |   Spawner_Organizations_ArtsQuad    |                                  |  0000000000039C6E  |  9CAA00C1130048D2  | EP08  |
 |  Spawner_Organizations_ScienceQuad  |                                  |  0000000000039C75  |  9CAA00C1130048D2  | EP08 |
-|    Spawner_CottageWorld_Foxhole     |                                  |  00000000000452E0  |  9CAA00C1130048D2  | EP 11|
-|  Spawner_CottageWorld_CritterTender |                                  |  00000000000452E1  |  9CAA00C1130048D2  | EP 11 |
+|    Spawner_CottageWorld_Foxhole     |                                  |  00000000000452E0  |  9CAA00C1130048D2  | EP11|
+|  Spawner_CottageWorld_CritterTender |                                  |  00000000000452E1  |  9CAA00C1130048D2  | EP11 |
 |            Spawner_Pier             |                                  |  000000000004FA0E  |  9CAA00C1130048D2  | EP12 |
-|       spawner_Walkby_Shell_01       |                                  |  0000000000051080  |  9CAA00C1130048D2  |     BG        |
+|       spawner_Walkby_Shell_01       |                                  |  0000000000051080  |  9CAA00C1130048D2  | BG |
 |      Spawner_EP18World_ShadyNPC     |                                  |  000000000006C356  |  9CAA00C1130048D2  | EP18  |
 |         Spawner_MagicPortal         |                                  |  00000000000379EE  |  68AD31F2CEF11600  | GP08  |
 |   Spawner_Batuu_Patrol_FirstOrder   |                                  |  000000000003D05E  |  9CAA00C1130048D2  | GP09 |
