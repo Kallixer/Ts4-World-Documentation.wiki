@@ -82,6 +82,41 @@ Related: [[Footprint]], [[World Landing Strip]]
 |       Spawner_VisitorArrival        |      Spawnpoint for Arrival      |  00000000000062B5  |  D1E4927DCBFD4DBA  |
 |           Spawner_Arrival           |   Spawnpoint for Player Arrival  |  00000000000062B2  |  68AD31F2CEF11600  |
 
+
+### Function of Values for Objects in Lot:\*\*\*\*\*\*
+* Objects Sims can interact with in the world, for example: Market stalls, chairs etc.
+
+|        Type        |           Function           |                   Explanation                   |
+| :----------------: | :--------------------------: | :---------------------------------------------: |
+|  AccumulatesSnow   |            0 or 1            |      0 = can't have snow; 1 = can have snow     |
+| DefinitionInstance |Definition Name and FNV64 Hash|    Only need to add the Hash ID of the object   |
+|    FootprintKey    |Object's Footprint Instance ID|  Good for restricting Pathing (Sims won't walk through object) |
+|     Orinetation    |   Quaternion (X, Y, Z, W)    |     Controls the rotation in all directions     |
+|      Position      |            X, Z, Y           |                       Location                  |
+|       Scale        |              Size            |   1 is normal size; below 1: smaller; above: 1 bigger    |
+|    MinSpeclod      |                              |   MinSpecLOD: 255                   |
+|       ObjectID     |          FNV64 Hash          |                  Unique Instance                |
+|      ParentID      |      Parent Object ID        | Example: Chairs have parentID of a Table |
+|       Slot         |           Slot Hash          | Example: Chairs need the Sloth Hash of the Parent Object: Table |
+
+
+### Function of Values for ObjectsNoScript in Lot:\*\*\*\*\*\*
+* Objects Sims can NOT interact with in the world, for example: plants, deco chairs etc.
+* Contains the backdrop for clouds (usually called _Matte_...)
+
+|        Type        |           Function           |                   Explanation                   |
+| :----------------: | :--------------------------: | :---------------------------------------------: |
+|  AccumulatesSnow   |            0 or 1            |      0 = can't have snow; 1 = can have snow     |
+| DefinitionInstance |Definition Name and FNV64 Hash|    Only need to add the Hash ID of the object   |
+|    FootprintKey    |Object's Footprint Instance ID|           Does not function            |
+|     Orinetation    |   Quaternion (X, Y, Z, W)    |     Controls the rotation in all directions     |
+|      Position      |            X, Z, Y           |                       Location                  |
+|       Scale        |              Size            |   1 is normal size; below 1: smaller; above: 1 bigger    |
+|    MinSpeclod      |                              |   MinSpecLOD: 255                   |
+|       ObjectID     |          FNV64 Hash          |                  Unique Instance                |
+|      ParentID      |      Parent Object ID        | Example: Chairs have parentID of a Table |
+|       Slot         |           Slot Hash          | Example: Chairs need the Sloth Hash of the Parent Object: Table |
+
 ---
 ### Types of Objects2 for Lot:0
 
