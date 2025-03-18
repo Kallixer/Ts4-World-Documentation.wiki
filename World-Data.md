@@ -2,9 +2,9 @@
 
 *Lot placements/rotations, Off lot non-usable object data, placement/rotation (trees, streetlights etc).*
 
-| Table of Contents |            |            |            |       |      |
-| :---------------: | :-------:  | :--------: | :-------:  |:---:  |:---: |
-| [Data](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Lights-Info#data) | [Function of Values](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Lights-Info#function-of-values) | [Light Definitions](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Lights-Info#types-of-light-definitions) | [Color Channels](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Lights-Info#color-channels---f9-f10-f11) | [Conversion Example](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Lights-Info#example-conversion-for-the-color-b64141) | [EA Color Examples](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Lights-Info#example-colors-by-ea-from-ep16_downtown_01world) |
+| Table of Contents |            |            |            |       |
+| :---------------: | :-------:  | :--------: | :-------:  |:---:  |
+| [Data](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Data#data) | [Lot Data](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Data#lot-data) | [Lot Size](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Data#lot-size) | [Lot Rotation](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Data#lot-rotation) | [ObjectManagerObjectData](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Data#objectmanagerobjectdata) |
 
 ### Data
 	ObjectsManagers: [List]
