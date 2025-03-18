@@ -8,7 +8,7 @@
 			DefinitonInstance:
 			F10: Green Color
 			F11: Blue Color
-			F12: Strength
+			F12: Opacity
 			F13:
 			F14: Size
 			F8:
@@ -37,8 +37,8 @@
 | :---------: | :------------------------: | :---------------------------------------------: |
 |     F10     |         Green Channel      |                Normalized RGB Value             |
 |     F11     |         Blue Channel       |                Normalized RGB Value             |
-|     F12     |           Strength         |    The lower the value, the dimmer the light    |
-|     F13     |                            |                                                 |
+|     F12     |    Opacity (Between 0-1)   |      The lower the value, the less opacity      |
+|     F13     |   Intensity, Brightness    | Usually set between 1-5. Setting it higher makes it very bright |
 |     F14     |             Size           |                                                 |
 |      F8     |                            |                                                 |
 |      F9     |        Red Channel         |                Normalized RGB Value             |
