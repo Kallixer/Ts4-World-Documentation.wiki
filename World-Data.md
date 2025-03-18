@@ -101,14 +101,14 @@ Contains non-playable objects such as Houses, Plants etc.
 
 ### Function of Values 
 
-|     Type    |           Function           |                   Explanation                   |
-| :---------: | :--------------------------: | :---------------------------------------------: |
-|      ID     |          FNV64 Hash          |                  Unique Instance                |
-|   Position  |            X, Z, Y           |                       Location                  |
-|   Rotation  |   Quaternion (X, Y, Z, W)    |     Controls the rotation in all directions     |
-| Definition  |Definition Name and FNV64 Hash| Tag: DGUD; Only need to add the Hash ID of the object |
-|   Scale     |              Size            |   1 is normal size; below 1: smaller; above: 1 bigger    |
-|  MinSpeclod |                              |  Tag: MLOD; MinSpecLOD: 255                   |
-|  ParentID   |      Parent Object ID        | Tag: PTID; Example: Chairs have parentID of a Table |
-|    Slot     |           Slot Hash          | Example: Chairs need the Sloth Hash of the Parent Object: Table |
-| CanHaveSnow |            0 or 1            | 0 = can't have snow; 1 = can have snow |
+|     Type    |           Function           |                   Explanation                   | Standard Tag |
+| :---------: | :--------------------------: | :---------------------------------------------: | :---------: |
+|      ID     |          FNV64 Hash          |                  Unique Instance                | ID |
+|   Position  |            X, Z, Y           |                       Location                  | POS |
+|   Rotation  |   Quaternion (X, Y, Z, W)    |     Controls the rotation in all directions     | ROT |
+| Definition  |Definition Name and FNV64 Hash| Only need to add the Hash ID of the object | DGUD |
+|   Scale     |              Size            |   1 is normal size; below 1: smaller; above: 1 bigger    | SCAL |
+|  MinSpeclod |                              |  MinSpecLOD: 255                   | MLOD |
+|  ParentID   |      Parent Object ID        | Example: Chairs have parentID of a Table | PTID |
+|    Slot     |           Slot Hash          | Example: Chairs need the Sloth Hash of the Parent Object: Table | SLOT |
+| CanHaveSnow |            0 or 1            | 0 = can't have snow; 1 = can have snow | SNOW |
