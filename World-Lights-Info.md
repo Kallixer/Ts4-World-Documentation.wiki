@@ -6,17 +6,17 @@
 	Items:
 		Entry:
 			DefinitonInstance:
-			F10:
-			F11:
-			F12:
+			F10: Green Color
+			F11: Blue Color
+			F12: Strength
 			F13:
-			F14:
+			F14: Size
 			F8:
-			F9:
-			Flags:
-			ObjectID:
-			Orientation:
-			Position:
+			F9: Red Color
+			Flags: Edge Appearance 
+			ObjectID: FNV64 Hash
+			Orientation: Quaternion Rotation
+			Position: X, Z, Y
 			S1:
 			U1:
 			U4:
@@ -64,3 +64,6 @@ Example Conversion for the color #b64141:
 |        Red: 182      | 182 ÷ 255 ≈ 0.7137 |           F9: 0.7137          |
 |       Green: 65      | 65 ÷ 255 ≈ 0.2549  |          F10: 0.2549          |
 |       Blue: 65       | 65 ÷ 255 ≈ 0.2549  |          F11: 0.2549          |
+
+
+
