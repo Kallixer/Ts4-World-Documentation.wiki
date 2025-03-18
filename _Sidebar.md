@@ -5,6 +5,7 @@
 
 ## World
 - [[.World File]]
+- [[Terminology]]
 
 ## World Resources
 1. [[World Water Manifest]]
