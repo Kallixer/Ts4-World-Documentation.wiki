@@ -100,7 +100,7 @@ Related: [[World Landing Strip]]
 |    FootprintKey    |Object's Footprint Instance ID|  Good for restricting Pathing (Sims won't walk through object) |
 |     Orinetation    |   Quaternion (X, Y, Z, W)    |     Controls the rotation in all directions     |
 |      Position      |            X, Z, Y           |                       Location                  |
-|       Scale        |              Size            |   1 is normal size; below 1: smaller; above: 1 bigger    |
+|       Scale        |              Size            |   1 is normal size; below 1: smaller; above 1: bigger    |
 |    MinSpeclod      |                              |   MinSpecLOD: 255                   |
 |       ObjectID     |          FNV64 Hash          |                  Unique Instance                |
 |      ParentID      |      Parent Object ID        | Example: Chairs have parentID of a Table |
