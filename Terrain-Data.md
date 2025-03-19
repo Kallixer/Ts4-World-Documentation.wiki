@@ -4,7 +4,8 @@
 
 Related; [[DST Image]]
 
-##### **Data:**
+---
+## **Data:**
 	ChunkData: [List]
 		Entry:
 			BlendData: [List]
@@ -42,3 +43,62 @@ Related; [[DST Image]]
 	SpecularCubeTexturePath: File path
 	U1:
 	Version: Resource Version
+
+
+---
+## Function of Values
+
+* MapHeight and MapWidth is needed if you want to maximize the space Sims can walk on and use. Great information for World Landing Strip.
+
+|          Type           |                Description                 | Example (Hexadecimal) | Example (Converted) |
+| :---------------------: | :----------------------------------------: | :-------------------: | :-----------------: |
+|       HeightScale       |               Scale of Height              |        0000012C       |         300         |
+| HighLODMaxChunkVertices | Max number of Vertices per High LOD Chunk  |        00001770       |         6000        |
+|    HighLODMaxVertices   |     Max number of Vertices per High LOD    |        00019E10       |         106000      |
+| LowLODMaxChunkVertices  |  Max number of Vertices per Low LOD Chunk  |        00000708       |         1800        |
+|    LowLODMaxVertices    |    Max number of Vertices per Low LOD      |        00000708       |         35600       |
+|        MapHeight        |               Size of the Map              |        00000180       |          384        |
+|         MapWidth        |               Size of the Map              |        00000180       |          384        |
+
+---
+## Chunk Data
+
+* Contains Information about the size and location of a terrain chunk
+* The number of entries correspond to the number of chunks
+
+|  Type |      Description       | Example (Hexadecimal) | Example (Converted) |
+| :---: | :--------------------: | :-------------------: | :-----------------: |
+| Width | The width of the chunk |        00000080       |         128         |
+|   X   | Location on the X Axis |        00000100       |         256         |
+|   Z   | Location on the Z Axis |        00000080       |         128         |
+
+---
+## Color Map Data
+
+* Contains Information about textures for the terrain
+
+---
+## Color Map Properties Data
+
+* Contains Information about textures for the terrain
+* Contains Terrain Texture Layers
+* Contains Sound Type of the Layer Sims walk on (example: when Sims walk on Sand, we will hear the corresponding Sound Type)
+* 
+
+### Terrain Layer Sound Types
+
+|     Type     |      Pack Example       |         World Example       | 
+| :----------: | :---------------------: | :-------------------------: |
+|   Default    |   Businesses & Hobbies  |     EP18_NewTown_01.world   |
+|     Dirt     |   Businesses & Hobbies  |    EP18_NewTown_01.world    |
+|     Snow     |       Snowy Escape      |   EP10_BaseCamp_01.world    |
+|    deepsnow  |       Snowy Escape      |   EP10_BaseCamp_01.world    |
+|    Stone     |        Get to Work      |  EP01_AlienWorld_01.world   |
+|   Leaves     |        Get to Work      |  EP01_AlienWorld_01.world   |
+|     Puddle   |        Get to Work      |  EP01_AlienWorld_01.world   |
+|     Grass    |        Get to Work      |  EP01_CivicCenter_01.world  |
+|     Sand     |    My Wedding Stories   |    GP11_Coastal_01.world    |
+|    Gravel    |       Cats & Dogs       |     EP04_Harbor_01.world    |
+|    Cement    |         Get Famous      | EP06_EastHollywood_01.world |
+|    Brick     |         Get Famous      |    EP06_Studio_01.world     |
+| Pine Needles |        Snowy Escape     | EP10_MountainTown_01.world  |
