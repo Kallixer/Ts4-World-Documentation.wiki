@@ -99,29 +99,52 @@ The number of lots do not account for the divided apartment lots as they are con
 ---
 ## EP08 - Discover University Worlds
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|   EP08_ArtsCampus_01.world    |     n      |   No   |     Britechester    |       -        |
+|   EP08_CollegeTown_01.world    |    n    |   No   |     Britechester    |       -        |
+|   EP08_STEMCampus_01.world    |      n     |   No   |    Britechester    |       -        |
 
 ---
 ## EP09 - Eco Lifestyle Worlds
 
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|   EP09_Industrial_01.world    |     n      |   No   |     Evergreen Harbor    |       -        |
+|   EP09_InnerCity_01.world    |    n    |   No   |     Evergreen Harbor    |       -        |
+|   EP09_Suburbs_01.world    |      n     |   No   |    Evergreen Harbor    |       -        |
 
 ---
 ## EP10 - Snowy Escape Worlds
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|     EP10_BaseCamp_01.world     |     n                 |  -Yes- |     Mt. Komorebi   |       -        |
+|     EP10_BaseCamp_02.world     |     n                 |  -Yes- |     Mt. Komorebi   |       -        |
+|     EP10_BaseCamp_03.world     |     n                 |  -Yes- |     Mt. Komorebi   |       -        |
+|   EP10_MountainTown_01.world   |     n                 |   No   |     Mt. Komorebi   |       -        |
+|    EP10_SummitTown_01.world    |     n      |   No   |     Mt. Komorebi   |       -        |
+|   EP10_TouristTown_01.world    |     n      |   No   |     Mt. Komorebi   |       -        |
 
 
 ---
 ## EP11 - Cottage Living Worlds
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|   EP11_Forest_01.world    |     n      |   No   |     Henford-on-Bagley    |       -        |
+|   EP11_Rural_01.world    |     n      |   No   |     Henford-on-Bagley    |       -        |
+|   EP11_Village_01.world    |     n      |   No   |     Henford-on-Bagley    |       -        |
 
 ---
 ## EP12 - High School Years Worlds
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|   EP12_HighSchool_01.world    |     n      |   No   |     Copperdale    |       -        |
+|   EP12_Pier_01.world    |     n      |   No   |     Copperdale    |       -        |
+|   EP12_TownSquare_01.world    |     n      |   No   |     Copperdale   |       -        |
 
 ---
 ## EP13 - Growing Together Worlds
