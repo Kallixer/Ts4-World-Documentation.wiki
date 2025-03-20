@@ -61,12 +61,17 @@ EP01_CivicCenter_01.world and 02 are the same?
 | EP03_fashionDistrict_01.world  |   Fashion District    |   No   |     San Myshuno    |       4        |
 |        EP03_Uptown.world       |         Uptown        |   No   |     San Myshuno    |       5        | 
 
-
+The number of lots do not account for the divided apartment lots as they are considered to be one lot by the world file.
 
 ---
 ## EP04 - Cats & Dogs Worlds
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|   EP04_Coastal_01.world    |     n      |   No   |     Brindleton Bay    |       -        |
+|   EP04_Harbor_01.world    |    n    |   No   |     Brindleton Bay    |       -        |
+|     EP04_Island_01.world    |      n     |   No   |     Brindleton Bay    |       -        |
+| EP04_TownSqaure_01.world  |   n    |   No   |     Brindleton Bay    |       -        |
 
 
 ---
