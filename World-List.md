@@ -53,6 +53,14 @@ EP01_CivicCenter_01.world and 02 are the same?
 ---
 ## EP03 - City Living Worlds
 
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|   EP03_ArtsQuarter_01.world    |     Arts Quarter      |   No   |     San Myshuno    |       4        |
+|   EP03_CentralPark_01.world    |    Myshuno Meadows    |   No   |     San Myshuno    |       1        |
+|     EP03_Docklands_01.world    |      Spice Market     |   No   |     San Myshuno    |       4        |
+| EP03_fashionDistrict_01.world  |   Fashion District    |   No   |     San Myshuno    |       4        |
+|        EP03_Uptown.world       |         Uptown        |   No   |     San Myshuno    |       5        | 
+
 
 
 ---
