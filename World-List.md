@@ -1,5 +1,7 @@
 List of worlds.
 
+- BG worlds are located in the Data folder.
+- All pack worlds are located in the Delta folder and then their respective Pack ID.
 ---
 
 ## BG - Base Game Worlds
