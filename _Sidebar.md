@@ -2,10 +2,11 @@
 - [[Home]]
 - [[Important Notes]]
 - [[Resource Relations]]
+- [[Terminology]]
 
 ## World
 - [[.World File]]
-- [[Terminology]]
+- [[World List]]
 
 ## World Resources
 1. [[World Water Manifest]]
