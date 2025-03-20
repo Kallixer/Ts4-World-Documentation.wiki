@@ -78,12 +78,21 @@ The number of lots do not account for the divided apartment lots as they are con
 ## EP06 - Get Famous Worlds
 
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|   EP06_EastHollywood_01.world    |     n      |   No   |     Del Sol Valley    |       -        |
+|   EP06_HollywoodHills_01.world    |    n    |   No   |     Del Sol Valley    |       -        |
+|   EP06_StarsBlvd_01.world    |      n     |   No   |     Del Sol Valley    |       -        |
+| EP06_Studio_01.world  |   n    |  -Yes-   |     Del Sol Valley    |       1        |
 
 ---
 ## EP07 - Island Living Worlds
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|   EP07_LocalIsland_01.world    |     n      |   No   |     Sulani    |       -        |
+|   EP07_Natural_Island_01.world    |    n    |   No   |     Sulani    |       -        |
+|   EP07_ResortIsland_01.world    |      n     |   No   |    Sulani    |       -        |
 
 ---
 ## EP08 - Discover University Worlds
