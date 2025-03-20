@@ -1,22 +1,172 @@
 List of worlds.
 
-|        World File Name         | World In-game Name | Hidden |     Region     | Lots |
-| :----------------------------: | :----------: | :----: | :------------: | :------------: |
-|     BG_Engagement_01.world     |c             |   No   |    Newcrest    |                |
-|     BG_Engagement_02.world     | Llama Lagoon |      No      |    Newcrest    |       5        |
-|     BG_Engagement_03.world     |c             |      No      |    Newcrest    |                |
-|         CAS_GCW.world*         |c             |    -Yes-     | Not Applicable |       -        |
-| GD_GardenCommunity_01_LL.world |c             |      No      |  Willow Creek  |                | 
-|     GD_GardenEstate_02.world   |c             |      No      |  Willow Creek  |                |
-|      GD_GardenPark_01.world    |c             |      No      |  Willow Creek  |       1        |  
-|  GD_GardenSuburbs_01_LL.world  |c             |      No      |  Willow Creek  |                |   
-|   GD_GardenWard_01_LL.world    |c             |      No      |  Willow Creek  |                |  
-|     GD_RBH_glade_01.world      |c             |    -Yes-     |  Willow Creek  |       1        |    
-|     GD_wardVenue_01_.world     |c             |      No      |  Willow Creek  |                | 
-|    SO_CactusBeach_01.world     |c             |      No      | Oasis Springs  |                | 
-|    SO_CactusVenus_01.world     |c             |      No      | Oasis Springs  |                |  
-|  SO_celebrityEstates_01.world  |c             |      No      | Oasis Springs  |                |  
-|     SO_DesertPark_01.world     |c             |      No      | Oasis Springs  |       1        | 
-|      SO_RBH_Cave_01.world      |c             |    -Yes-     | Oasis Springs  |       1        | 
-|    SO_retroSuburbs_01.world    |c             |      No      | Oasis Springs  |                | 
-|     SO_SkywardPalms.world      |c             |      No      | Oasis Springs  |                |   
+---
+
+## BG - Base Game Worlds
+
+|        World File Name         |   World In-game Name  | Hidden |     Region     | Lots |
+| :----------------------------: | :-------------------: | :----: | :------------: | :------------: |
+|     BG_Engagement_01.world     |     Ridgeline Drive   |   No   |    Newcrest    |       5        |
+|     BG_Engagement_02.world     |     Llama Lagoon      |   No   |    Newcrest    |       5        |
+|     BG_Engagement_03.world     |      Bridgeview       |   No   |    Newcrest    |       5        |
+|         CAS_GCW.world*         |     Create-A-Sim      | -Yes-  | Not Applicable |       -        |
+| GD_GardenCommunity_01_LL.world |     Pendula View      |   No   |  Willow Creek  |       4        | 
+|     GD_GardenEstate_02.world   |    Sage Estates       |   No   |  Willow Creek  |                |
+|      GD_GardenPark_01.world    | Magnolia Blossom Park |   No   |  Willow Creek  |       1        |  
+|  GD_GardenSuburbs_01_LL.world  |    Courtyard Lane     |   No   |  Willow Creek  |                |   
+|   GD_GardenWard_01_LL.world    |     Foundry Cove      |   No   |  Willow Creek  |                |  
+|     GD_RBH_glade_01.world      |     Sylvan Glade      | -Yes-  |  Willow Creek  |       1        |    
+|     GD_wardVenue_01_.world     |    Crawdad Quarter    |   No   |  Willow Creek  |                | 
+|    SO_CactusBeach_01.world     |    Bedrock Strait     |   No   | Oasis Springs  |                | 
+|    SO_CactusVenus_01.world     |     Mirage Canyon     |   No   | Oasis Springs  |                |  
+|  SO_celebrityEstates_01.world  |   Acquisition Butte   |   No   | Oasis Springs  |                |  
+|     SO_DesertPark_01.world     |   Desert Bloom Park   |   No   | Oasis Springs  |       1        | 
+|      SO_RBH_Cave_01.world      |   Forgotten Grotto    | -Yes-  | Oasis Springs  |       1        | 
+|    SO_retroSuburbs_01.world    |   Parched Prospect    |   No   | Oasis Springs  |                | 
+|     SO_SkywardPalms.world      |    Skyward Palms      |   No   | Oasis Springs  |                |   
+
+---
+## EP01 - Get to Work Worlds
+
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|    EP01_AlienWorld_01.world    |         Sixam         | -Yes-  | Magnolia Promenade |       1        |
+|    EP01_CivicCenter_01.world   |      Civic Center     | -Yes-  | Magnolia Promenade |       2        |
+|    EP01_CivicCenter_02.world   |      Civic Center     | -Yes-  | Magnolia Promenade |       2        |
+|    EP01_Retails_01.world       |  Magnolia Promenade   |   No   | Magnolia Promenade |       4        |
+|     EP01_ScienceLab.world      |      Science Lab      | -Yes-  | Magnolia Promenade |       1        | 
+
+EP01_CivicCenter_01.world and 02 are the same?
+
+---
+## EP02 - Get Together Worlds
+
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|     EP02_Business_01.world     |     Lykke Centre      |   No   |     Windenburg     |       5        |
+|   EP02_ChaletGarden_01.world   |   Von Haunt Estate    |   No   |     Windenburg     |       1        |
+|      EP02_Island_01.world      |   The Crumbling Isle  |   No   |     Windenburg     |       5        |
+|   EP02_IslandBluff_01.world    |      The Bluffs       |   No   |     Windenburg     |       1        |
+|       EP02_OldTown.world       |      Olde Platz       |   No   |     Windenburg     |       8        | 
+|    EP02_OldTownRuins.world     |     Ancient Ruins     |   No   |     Windenburg     |       1        | 
+|        EP02_Rural.world        |       Windslar        |   No   |     Windenburg     |       6        | 
+---
+## EP03 - City Living Worlds
+
+
+
+---
+## EP04 - Cats & Dogs Worlds
+
+
+
+
+---
+## EP06 - Get Famous Worlds
+
+
+
+
+---
+## EP07 - Island Living Worlds
+
+
+
+---
+## EP08 - Discover University Worlds
+
+
+
+---
+## EP09 - Eco Lifestyle Worlds
+
+
+
+
+---
+## EP10 - Snowy Escape Worlds
+
+
+
+
+---
+## EP11 - Cottage Living Worlds
+
+
+
+---
+## EP12 - High School Years Worlds
+
+
+
+---
+## EP13 - Growing Together Worlds
+
+
+
+
+---
+## EP14 - Horse Ranch Worlds
+
+
+
+
+---
+## EP15 - For Rent Worlds
+
+
+
+---
+## EP16 - Lovestruck Worlds
+
+
+
+---
+## EP17 - Life & Death Worlds
+
+
+
+---
+## EP17 - Businesses & Hobbies Worlds
+
+
+
+
+---
+## GP01 - Outdoor Retreat Worlds
+
+
+
+
+---
+## GP04 - Vampires Worlds
+
+
+
+---
+## GP06 - Jungle Adventure Worlds
+
+
+
+---
+## GP07 - Strangerville Worlds
+
+
+
+---
+## GP08 - Realm of Magic Worlds
+
+
+
+---
+## GP09 - Star Wars: Journey to Batuu Worlds
+
+
+
+---
+## GP11 - My Wedding Stories Worlds
+
+
+
+---
+## GP12 - Werewolves Worlds
