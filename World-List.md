@@ -161,9 +161,9 @@ The number of lots do not account for the divided apartment lots as they are con
 
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP14_Park_01.world    |     n      |   No   |     Chestnut_Ridge|       -        |
-|   EP14_Ranches_01.world    |     n      |   No   |     Chestnut_Ridge   |       -        |
-|   EP14_Town_01.world    |     n      |   No   |    Chestnut_Ridge   |       -        |
+|      EP14_Park_01.world        |    Galloping Gulch    |   No   |   Chestnut_Ridge   |       3        |
+|      EP14_Ranches_01.world     |      Riders' Glen     |   No   |   Chestnut_Ridge   |       5        |
+|       EP14_Town_01.world       |     New Appaloosa     |   No   |   Chestnut_Ridge   |       5        |
 
 
 ---
@@ -171,27 +171,27 @@ The number of lots do not account for the divided apartment lots as they are con
 
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP15_RiverDelta_01.world    |     n      |   No   |     Tomarang|       -        |
-|   EP15_Urban_01.world    |     n      |   No   |     Tomarang   |       -        |
+|    EP15_RiverDelta_01.world    |       Koh Sahpa       |   No   |      Tomarang      |       5        |
+|       EP15_Urban_01.world      |       Morensong       |   No   |      Tomarang      |       4        |
 
 ---
 ## EP16 - Lovestruck Worlds
 
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP16_CentralSquare_01.world    |     n      |   No   |     Ciudad Enamorada|       -        |
-|   EP16_Downtown_01.world    |     n      |   No   |     Ciudad Enamorada   |       -        |
-|   EP16_Suburban_01.world    |     n      |   No   |     Ciudad Enamorada   |       -        |
+|  EP16_CentralSquare_01.world   |    Plaza Mariposa     |   No   |  Ciudad Enamorada  |       4        |
+|     EP16_Downtown_01.world     |     Nuevo Corazón     |   No   |  Ciudad Enamorada  |       4        |
+|     EP16_Suburban_01.world     |     Vista Hermosa     |   No   |  Ciudad Enamorada  |       5        |
 
 ---
 ## EP17 - Life & Death Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP17_Afterlife_01.world    |     n      |   No  |     Ravenwood|       -        |
-|   EP17_Countryside_01.world    |     n      |   No   |     Ravenwood   |       -        |
-|   EP17_Grim_01.world    |     n      |   -Yes-    |     Ravenwood   |       -        |
-|   EP17_Village_01.world    |     n      |   No   |     Ravenwood   |       -        |
+|        World File Name         |   World In-game Name   | Hidden |     Region      |      Lots      |
+| :----------------------------: | :--------------------: | :----: | :-------------: | :------------: |
+|    EP17_Afterlife_01.world     |      Mourningvale      |   No   |     Ravenwood   |       4        |
+|   EP17_Countryside_01.world    |    Whispering Glen     |   No   |     Ravenwood   |       4        |
+|       EP17_Grim_01.world       | Netherworld Department | -Yes-  |     Ravenwood   |       1        |
+|     EP17_Village_01.world      |     Crow's Crossing    |   No   |     Ravenwood   |       5        |
 
 ---
 ## EP17 - Businesses & Hobbies Worlds
@@ -222,27 +222,47 @@ The number of lots do not account for the divided apartment lots as they are con
 ---
 ## GP06 - Jungle Adventure Worlds
 
-
+|        World File Name         |      World In-game Name     | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------------: | :----: | :----------------: | :------------: |
+|      GP06_Jungle_01.world      |       Belomisia Jungle      |   No   |    Selvadorada     |       3        |
+|   GP06_Marketplace_01.world    | Puerto Llamante Marketplace |   No   |    Selvadorada     |       4        |
 
 ---
 ## GP07 - Strangerville Worlds
 
-
-
+|        World File Name         |  World In-game Name | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-----------------: | :----: | :----------------: | :------------: |
+|   GP07_CraterBase_01.world     |   The ██████ Lab    |   No   |   StrangerVille    |       1        |
+|    GP07_Downtown_01.world      | StrangerVille Plaza |   No   |   StrangerVille    |       6        |
+|    GP07_Outskirts_01.world     |     Shady Acres     |   No   |   StrangerVille    |       5        |
 ---
 ## GP08 - Realm of Magic Worlds
 
-
+|        World File Name         |   World In-game Name | Hidden |       Region       |      Lots      |
+| :----------------------------: | :------------------: | :----: | :----------------: | :------------: |
+|   GP08_MagicRealm_01.world     |   The Magic Realm    | -Yes-  |   Glimmerbrook     |       1        |
+|    GP08_Village_01.world       | Glimmerbrook Village |   No   |   Glimmerbrook     |       5        |
 
 ---
 ## GP09 - Star Wars: Journey to Batuu Worlds
 
-
+|  World File Name  |   World In-game Name  | Hidden |   Region    |      Lots      |
+| :---------------: | :-------------------: | :----: | :---------: | :------------: |
+| GP09_FOO_01.world |  First Order District | -Yes-  |   Batuu     |       1        |
+| GP09_RES_01.world | Resistance Encampment |   No   |   Batuu     |       1        |
+| GP09_SMG_01.world |  Black Spire Outpost  |   No   |   Batuu     |       1        |
 
 ---
 ## GP11 - My Wedding Stories Worlds
 
-
+|    World File Name    |   World In-game Name  | Hidden |   Region    |      Lots      |
+| :-------------------: | :-------------------: | :----: | :---------: | :------------: |
+| GP11_Coastal_01.world |     Porto Luminoso    |   No   |   Tartosa   |       5        |
+|  GP11_Inland_01.world |     Terra Amorosa     |   No   |   Tartosa   |       4        |
 
 ---
 ## GP12 - Werewolves Worlds
+
+|    World File Name    |   World In-game Name  | Hidden |     Region     |      Lots      |
+| :-------------------: | :-------------------: | :----: | :------------: | :------------: |
+|   GP12_Town_01.world  |     Moonwood Mill     |   No   |  Moonwood Mill |       5        |
