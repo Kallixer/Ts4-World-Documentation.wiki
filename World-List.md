@@ -6,7 +6,7 @@ List of worlds.
 
 ## BG - Base Game Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |     Region     | Lots |
+|        World File Name         |   World In-game Name  | Hidden |     Region     |      Lots      |  
 | :----------------------------: | :-------------------: | :----: | :------------: | :------------: |
 |     BG_Engagement_01.world     |     Ridgeline Drive   |   No   |    Newcrest    |       5        |
 |     BG_Engagement_02.world     |     Llama Lagoon      |   No   |    Newcrest    |       5        |
@@ -92,18 +92,18 @@ The number of lots do not account for the divided apartment lots as they are con
 
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP07_LocalIsland_01.world    |     n      |   No   |     Sulani    |       -        |
-|   EP07_Natural_Island_01.world    |    n    |   No   |     Sulani    |       -        |
-|   EP07_ResortIsland_01.world    |      n     |   No   |    Sulani    |       -        |
+|   EP07_LocalIsland_01.world    |     Ohan'ali Town     |   No   |       Sulani       |       6        |
+|  EP07_Natural_Island_01.world  |       Mua Pel'am      |   No   |       Sulani       |       3        |
+|   EP07_ResortIsland_01.world   |      Lani St. Taz     |   No   |       Sulani       |       5        |
 
 ---
 ## EP08 - Discover University Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP08_ArtsCampus_01.world    |     n      |   No   |     Britechester    |       -        |
-|   EP08_CollegeTown_01.world    |    n    |   No   |     Britechester    |       -        |
-|   EP08_STEMCampus_01.world    |      n     |   No   |    Britechester    |       -        |
+|        World File Name         |     World In-game Name     | Hidden |       Region       |      Lots      |
+| :----------------------------: | :------------------------: | :----: | :----------------: | :------------: |
+|    EP08_ArtsCampus_01.world    | University of Britechester |   No   |     Britechester   |       4        |
+|   EP08_CollegeTown_01.world    |         Gibbs Hill         |   No   |     Britechester   |       5        |
+|    EP08_STEMCampus_01.world    |      Foxbury Institute     |   No   |     Britechester   |       4        |
 
 ---
 ## EP09 - Eco Lifestyle Worlds
@@ -111,21 +111,21 @@ The number of lots do not account for the divided apartment lots as they are con
 
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP09_Industrial_01.world    |     n      |   No   |     Evergreen Harbor    |       -        |
-|   EP09_InnerCity_01.world    |    n    |   No   |     Evergreen Harbor    |       -        |
-|   EP09_Suburbs_01.world    |      n     |   No   |    Evergreen Harbor    |       -        |
+|    EP09_Industrial_01.world    |   Port Promise  |   No   |     Evergreen Harbor    |       5        |
+|    EP09_InnerCity_01.world     |    n    |   No   |     Evergreen Harbor    |       -        |
+|     EP09_Suburbs_01.world      |      n     |   No   |    Evergreen Harbor    |       -        |
 
 ---
 ## EP10 - Snowy Escape Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|     EP10_BaseCamp_01.world     |     n                 |  -Yes- |     Mt. Komorebi   |       -        |
-|     EP10_BaseCamp_02.world     |     n                 |  -Yes- |     Mt. Komorebi   |       -        |
-|     EP10_BaseCamp_03.world     |     n                 |  -Yes- |     Mt. Komorebi   |       -        |
-|   EP10_MountainTown_01.world   |     n                 |   No   |     Mt. Komorebi   |       -        |
-|    EP10_SummitTown_01.world    |     n      |   No   |     Mt. Komorebi   |       -        |
-|   EP10_TouristTown_01.world    |     n      |   No   |     Mt. Komorebi   |       -        |
+|        World File Name         |   World In-game Name   | Hidden |       Region       |      Lots      |
+| :----------------------------: | :--------------------: | :----: | :----------------: | :------------: |
+|     EP10_BaseCamp_01.world     | Mt. Komorebi Base Camp |  -Yes- |     Mt. Komorebi   |       1        |
+|     EP10_BaseCamp_02.world     |    The Croft Icefall   |  -Yes- |     Mt. Komorebi   |       1        |
+|     EP10_BaseCamp_03.world     |    Mt. Komorebi Peak   |  -Yes- |     Mt. Komorebi   |       1        |
+|   EP10_MountainTown_01.world   |      Senbamachi        |   No   |     Mt. Komorebi   |       5        |
+|    EP10_SummitTown_01.world    |        Yukimatsu       |   No   |     Mt. Komorebi   |       4        |
+|   EP10_TouristTown_01.world    |          Wakaba        |   No   |     Mt. Komorebi   |       5        |
 
 
 ---
@@ -133,27 +133,27 @@ The number of lots do not account for the divided apartment lots as they are con
 
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP11_Forest_01.world    |     n      |   No   |     Henford-on-Bagley    |       -        |
-|   EP11_Rural_01.world    |     n      |   No   |     Henford-on-Bagley    |       -        |
-|   EP11_Village_01.world    |     n      |   No   |     Henford-on-Bagley    |       -        |
+|      EP11_Forest_01.world      |   The Bramblewood     |   No   |  Henford-on-Bagley |       4        |
+|      EP11_Rural_01.world       |    Old New Henford    |   No   |  Henford-on-Bagley |       4        |
+|      EP11_Village_01.world     |       Finchwick       |   No   |  Henford-on-Bagley |       -        |
 
 ---
 ## EP12 - High School Years Worlds
 
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP12_HighSchool_01.world    |     n      |   No   |     Copperdale    |       -        |
-|   EP12_Pier_01.world    |     n      |   No   |     Copperdale    |       -        |
-|   EP12_TownSquare_01.world    |     n      |   No   |     Copperdale   |       -        |
+|    EP12_HighSchool_01.world    |   Rockridge Heights   |   No   |     Copperdale     |       2        |
+|       EP12_Pier_01.world       |     Plumbite Cove     |   No   |     Copperdale     |       5        |
+|    EP12_TownSquare_01.world    |    Prescott Square    |   No   |     Copperdale     |       5        |
 
 ---
 ## EP13 - Growing Together Worlds
 
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP13_AcrossTheBay_01.world    |     n      |   No   |     San Sequoia|       -        |
-|   EP13_ThePark_01.world    |     n      |   No   |     San Sequoia   |       -        |
-|   EP13_WaterFront_01.world    |     n      |   No   |    San Sequoia   |       -        |
+|   EP13_AcrossTheBay_01.world   |    Hopewell Hills     |   No   |     San Sequoia    |       4        |
+|     EP13_ThePark_01.world      |    Gilbert Gardens    |   No   |     San Sequoia    |       4        |
+|    EP13_WaterFront_01.world    |   Anchorpoint Wharf   |   No   |     San Sequoia    |       4        |
 
 
 ---
