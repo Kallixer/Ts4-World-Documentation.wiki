@@ -149,46 +149,75 @@ The number of lots do not account for the divided apartment lots as they are con
 ---
 ## EP13 - Growing Together Worlds
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|   EP13_AcrossTheBay_01.world    |     n      |   No   |     San Sequoia|       -        |
+|   EP13_ThePark_01.world    |     n      |   No   |     San Sequoia   |       -        |
+|   EP13_WaterFront_01.world    |     n      |   No   |    San Sequoia   |       -        |
 
 
 ---
 ## EP14 - Horse Ranch Worlds
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|   EP14_Park_01.world    |     n      |   No   |     Chestnut_Ridge|       -        |
+|   EP14_Ranches_01.world    |     n      |   No   |     Chestnut_Ridge   |       -        |
+|   EP14_Town_01.world    |     n      |   No   |    Chestnut_Ridge   |       -        |
 
 
 ---
 ## EP15 - For Rent Worlds
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|   EP15_RiverDelta_01.world    |     n      |   No   |     Tomarang|       -        |
+|   EP15_Urban_01.world    |     n      |   No   |     Tomarang   |       -        |
 
 ---
 ## EP16 - Lovestruck Worlds
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|   EP16_CentralSquare_01.world    |     n      |   No   |     Ciudad Enamorada|       -        |
+|   EP16_Downtown_01.world    |     n      |   No   |     Ciudad Enamorada   |       -        |
+|   EP16_Suburban_01.world    |     n      |   No   |     Ciudad Enamorada   |       -        |
 
 ---
 ## EP17 - Life & Death Worlds
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|   EP17_Afterlife_01.world    |     n      |   No  |     Ravenwood|       -        |
+|   EP17_Countryside_01.world    |     n      |   No   |     Ravenwood   |       -        |
+|   EP17_Grim_01.world    |     n      |   -Yes-    |     Ravenwood   |       -        |
+|   EP17_Village_01.world    |     n      |   No   |     Ravenwood   |       -        |
 
 ---
 ## EP17 - Businesses & Hobbies Worlds
 
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|      EP18_NewTown_01.world     |        Iverstad       |   No   |      Nordhaven     |       6        |
+|      EP18_OldTown_01.world     |       Gammelvik       |   No   |      Nordhaven     |       6        |
 
 ---
 ## GP01 - Outdoor Retreat Worlds
 
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|    GP01_Campground_01.world    |      Campground       |   No   |    Granite Falls   |       5        |
+|      GP01_Forest_01.world      | Granite Falls Forest  |   No   |    Granite Falls   |       1        |
+|  GP01_HermitDwelling_01.world  |    Hermit's House     | -Yes-  |    Granite Falls   |       1        |
 
 ---
 ## GP04 - Vampires Worlds
 
-
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|   GP04_VampireWorld_01.world   |   Forgotten Hollow    |   No   |  Forgotten Hollow  |       5        |
 
 ---
 ## GP06 - Jungle Adventure Worlds
