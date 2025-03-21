@@ -177,9 +177,9 @@ The number of lots do not account for the divided apartment lots as they are con
 
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|      EP14_Park_01.world        |    Galloping Gulch    |   No   |   Chestnut_Ridge   |       3        |
-|      EP14_Ranches_01.world     |      Riders' Glen     |   No   |   Chestnut_Ridge   |       5        |
-|       EP14_Town_01.world       |     New Appaloosa     |   No   |   Chestnut_Ridge   |       5        |
+|      EP14_Park_01.world        |    Galloping Gulch    |   No   |   Chestnut Ridge   |       3        |
+|      EP14_Ranches_01.world     |      Riders' Glen     |   No   |   Chestnut Ridge   |       5        |
+|       EP14_Town_01.world       |     New Appaloosa     |   No   |   Chestnut Ridge   |       5        |
 
 
 ---
