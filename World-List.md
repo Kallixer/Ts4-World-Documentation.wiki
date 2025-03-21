@@ -70,10 +70,10 @@ The number of lots do not account for the divided apartment lots as they are con
 
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP04_Coastal_01.world    |     n      |   No   |     Brindleton Bay    |       -        |
-|   EP04_Harbor_01.world    |    n    |   No   |     Brindleton Bay    |       -        |
-|     EP04_Island_01.world    |      n     |   No   |     Brindleton Bay    |       -        |
-| EP04_TownSqaure_01.world  |   n    |   No   |     Brindleton Bay    |       -        |
+|     EP04_Coastal_01.world      |     Cavalier Cove     |   No   |    Brindleton Bay  |       5        |
+|      EP04_Harbor_01.world      |   Whiskerman's Wharf  |   No   |    Brindleton Bay  |       5        |
+|       EP04_Island_01.world     |    Deadgrass Isle     |   No   |    Brindleton Bay  |       1        |
+|    EP04_TownSqaure_01.world    |     Sable Square      |   No   |    Brindleton Bay  |       5        |
 
 
 ---
@@ -82,10 +82,10 @@ The number of lots do not account for the divided apartment lots as they are con
 
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP06_EastHollywood_01.world    |     n      |   No   |     Del Sol Valley    |       -        |
-|   EP06_HollywoodHills_01.world    |    n    |   No   |     Del Sol Valley    |       -        |
-|   EP06_StarsBlvd_01.world    |      n     |   No   |     Del Sol Valley    |       -        |
-| EP06_Studio_01.world  |   n    |  -Yes-   |     Del Sol Valley    |       1        |
+|  EP06_EastHollywood_01.world   |                n      |   No   |   Del Sol Valley   |       3        |
+|  EP06_HollywoodHills_01.world  |                  n    |   No   |   Del Sol Valley   |       3        |
+|    EP06_StarsBlvd_01.world     |  Starlight Boulevard  |   No   |   Del Sol Valley   |       5        |
+|      EP06_Studio_01.world      |    Plumbob Pictures   |  -Yes- |   Del Sol Valley   |       1        |
 
 ---
 ## EP07 - Island Living Worlds
