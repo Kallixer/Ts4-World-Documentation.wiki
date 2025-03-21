@@ -13,19 +13,19 @@ List of worlds.
 |     BG_Engagement_03.world     |      Bridgeview       |   No   |    Newcrest    |       5        |
 |         CAS_GCW.world*         |     Create-A-Sim      | -Yes-  | Not Applicable |       -        |
 | GD_GardenCommunity_01_LL.world |     Pendula View      |   No   |  Willow Creek  |       4        | 
-|     GD_GardenEstate_02.world   |    Sage Estates       |   No   |  Willow Creek  |                |
+|     GD_GardenEstate_02.world   |    Sage Estates       |   No   |  Willow Creek  |       2        |
 |      GD_GardenPark_01.world    | Magnolia Blossom Park |   No   |  Willow Creek  |       1        |  
-|  GD_GardenSuburbs_01_LL.world  |    Courtyard Lane     |   No   |  Willow Creek  |                |   
-|   GD_GardenWard_01_LL.world    |     Foundry Cove      |   No   |  Willow Creek  |                |  
+|  GD_GardenSuburbs_01_LL.world  |    Courtyard Lane     |   No   |  Willow Creek  |       5        |   
+|   GD_GardenWard_01_LL.world    |     Foundry Cove      |   No   |  Willow Creek  |       5        |  
 |     GD_RBH_glade_01.world      |     Sylvan Glade      | -Yes-  |  Willow Creek  |       1        |    
-|     GD_wardVenue_01_.world     |    Crawdad Quarter    |   No   |  Willow Creek  |                | 
-|    SO_CactusBeach_01.world     |    Bedrock Strait     |   No   | Oasis Springs  |                | 
-|    SO_CactusVenus_01.world     |     Mirage Canyon     |   No   | Oasis Springs  |                |  
-|  SO_celebrityEstates_01.world  |   Acquisition Butte   |   No   | Oasis Springs  |                |  
+|     GD_wardVenue_01_.world     |    Crawdad Quarter    |   No   |  Willow Creek  |       4        | 
+|    SO_CactusBeach_01.world     |    Bedrock Strait     |   No   | Oasis Springs  |       5        | 
+|    SO_CactusVenus_01.world     |     Mirage Canyon     |   No   | Oasis Springs  |       4        |  
+|  SO_celebrityEstates_01.world  |   Acquisition Butte   |   No   | Oasis Springs  |       2        |  
 |     SO_DesertPark_01.world     |   Desert Bloom Park   |   No   | Oasis Springs  |       1        | 
 |      SO_RBH_Cave_01.world      |   Forgotten Grotto    | -Yes-  | Oasis Springs  |       1        | 
-|    SO_retroSuburbs_01.world    |   Parched Prospect    |   No   | Oasis Springs  |                | 
-|     SO_SkywardPalms.world      |    Skyward Palms      |   No   | Oasis Springs  |                |   
+|    SO_retroSuburbs_01.world    |   Parched Prospect    |   No   | Oasis Springs  |       5        | 
+|     SO_SkywardPalms.world      |    Skyward Palms      |   No   | Oasis Springs  |       4        |   
 
 ---
 ## EP01 - Get to Work Worlds
