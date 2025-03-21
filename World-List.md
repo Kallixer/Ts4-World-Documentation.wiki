@@ -2,6 +2,18 @@ List of worlds.
 
 - BG worlds are located in the Data folder.
 - All pack worlds are located in the Delta folder and then their respective Pack ID.
+
+---
+## Table of Contents
+
+||      |      |      |      |      |      |      |      |      |      |      |      |      |      |      |      |      |      |
+| :---------------: | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  |
+| [BG](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#data) | [EP01](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot) | [EP02](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#function-of-values-for-objects-in-lot) | [EP03](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#function-of-values-for-objectsnoscript-in-lot) | [EP04](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-objects2-for-lot0) | [EP06](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [EP07](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [EP08](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [EP09](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [EP10](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [EP11](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [EP12](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [EP13](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [EP14](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [EP15](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [EP16](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [EP17](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [EP18](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) |
+
+||      |      |      |      |      |      |      |      |      |      |      |      |      |      |      |      |      |      |
+| :---------------: | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  | :-:  |
+| [GP01](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [GP04](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [GP06](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [GP07](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [GP08](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [GP09](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [GP11](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) | [GP12](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Object-Data#types-of-locators-for-lot0) |
+
 ---
 
 ## BG - Base Game Worlds
