@@ -41,6 +41,8 @@ Related: [[.World File]], [Region](https://github.com/Kallixer/Ts4-World-Documen
 |    SO_retroSuburbs_01.world    |   Parched Prospect    |   No   | Oasis Springs  |       5        | 
 |     SO_SkywardPalms.world      |    Skyward Palms      |   No   | Oasis Springs  |       4        |   
 
+*CAS_GCW.world is the world that loads when you load Create-A-Sim.
+
 ---
 ## EP01 - Get to Work Worlds
 
