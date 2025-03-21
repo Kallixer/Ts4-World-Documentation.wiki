@@ -135,7 +135,7 @@ The number of lots do not account for the divided apartment lots as they are con
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
 |      EP11_Forest_01.world      |   The Bramblewood     |   No   |  Henford-on-Bagley |       4        |
 |      EP11_Rural_01.world       |    Old New Henford    |   No   |  Henford-on-Bagley |       4        |
-|      EP11_Village_01.world     |       Finchwick       |   No   |  Henford-on-Bagley |       -        |
+|      EP11_Village_01.world     |       Finchwick       |   No   |  Henford-on-Bagley |       4        |
 
 ---
 ## EP12 - High School Years Worlds
