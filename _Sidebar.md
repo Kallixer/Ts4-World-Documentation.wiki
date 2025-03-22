@@ -7,6 +7,7 @@
 ## World
 - [[.World File]]
 - [[World List]]
+- [Lot List (External Link)](https://docs.google.com/spreadsheets/d/1LzTOBGsGp4J8F-WZhRHRAg4GhypN-cGNKkIU_6wbTyc/edit?usp=sharing)
 
 ## World Resources
 1. [[World Water Manifest]]
