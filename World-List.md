@@ -98,8 +98,8 @@ The number of lots do not account for the divided apartment lots as they are con
 
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|  EP06_EastHollywood_01.world   |                n      |   No   |   Del Sol Valley   |       3        |
-|  EP06_HollywoodHills_01.world  |                  n    |   No   |   Del Sol Valley   |       3        |
+|  EP06_EastHollywood_01.world   |      Mirage Park      |   No   |   Del Sol Valley   |       3        |
+|  EP06_HollywoodHills_01.world  |     The Pinnacles     |   No   |   Del Sol Valley   |       3        |
 |    EP06_StarsBlvd_01.world     |  Starlight Boulevard  |   No   |   Del Sol Valley   |       5        |
 |      EP06_Studio_01.world      |    Plumbob Pictures   |  -Yes- |   Del Sol Valley   |       1        |
 
@@ -127,9 +127,9 @@ The number of lots do not account for the divided apartment lots as they are con
 
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|    EP09_Industrial_01.world    |   Port Promise  |   No   |     Evergreen Harbor    |       5        |
-|    EP09_InnerCity_01.world     |    n    |   No   |     Evergreen Harbor    |       -        |
-|     EP09_Suburbs_01.world      |      n     |   No   |    Evergreen Harbor    |       -        |
+|    EP09_Industrial_01.world    |     Port Promise      |   No   |  Evergreen Harbor  |       5        |
+|    EP09_InnerCity_01.world     |    Conifer Station    |   No   |  Evergreen Harbor  |       4        |
+|     EP09_Suburbs_01.world      |     Grims Quarry      |   No   |  Evergreen Harbor  |       4        |
 
 ---
 ## EP10 - Snowy Escape Worlds
