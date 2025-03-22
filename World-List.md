@@ -3,7 +3,7 @@ List of worlds.
 - BG worlds are located in the Data folder.
 - All pack worlds are located in the Delta folder and then their respective Pack ID.
 
-Related: [[.World File]], [Region](https://github.com/Kallixer/Ts4-World-Documentation/wiki/Terminology#terminology-on-maps)
+Related: [[.World File]], [Region](https://github.com/Kallixer/Ts4-World-Documentation/wiki/Terminology#terminology-on-maps), [Lot List (External Link)](https://docs.google.com/spreadsheets/d/1LzTOBGsGp4J8F-WZhRHRAg4GhypN-cGNKkIU_6wbTyc/edit?usp=sharing)
 
 ---
 ## Table of Contents
