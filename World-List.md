@@ -49,8 +49,8 @@ Related: [[.World File]], [Region](https://github.com/Kallixer/Ts4-World-Documen
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
 |    EP01_AlienWorld_01.world    |         Sixam         | -Yes-  | Magnolia Promenade |       1        |
-|    EP01_CivicCenter_01.world   |      Civic Center     | -Yes-  | Magnolia Promenade |       2        |
-|    EP01_CivicCenter_02.world   |      Civic Center     | -Yes-  | Magnolia Promenade |       2        |
+|    EP01_CivicCenter_01.world   |      Civic Center (Police Station/Hospital)     | -Yes-  | Magnolia Promenade |       2        |
+|    EP01_CivicCenter_02.world   |      Civic Center (Police Station/Hospital)    | -Yes-  | Magnolia Promenade |       2        |
 |    EP01_Retails_01.world       |  Magnolia Promenade   |   No   | Magnolia Promenade |       4        |
 |     EP01_ScienceLab.world      |      Science Lab      | -Yes-  | Magnolia Promenade |       1        | 
 
