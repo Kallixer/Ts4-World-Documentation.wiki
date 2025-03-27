@@ -4,13 +4,15 @@
 *This tutorial will cover how to unlock, adjust and edit existing apartment lots.*
 
 Notes:
+- While the architectural elements are done on a world default basic, the objects are done per save.
 - Foundations on apartment lots turn invisible. This is by design.
 - As this tutorial does not cover adding/removing apartments, your edited lot must have the same amount of apartments.
 - Every apartment must have at least one room on the first floor to show up in the map apartment picker and is not loaded.
 - This tutorial does not apply to penthouses
-- While the architectural elements are done on a world default basic, the objects are done per save.
+- If you would like to reverse the changes to the world file, replace it with an unedited version or repair your game.
 ## Before you start
 - ⚠️ Backup your saves, screenshots, tray and mods folder. ⚠️  (Standard practice)
+- When you get to it, also backup the world file you are about to edit. (This allows to easily revert the changes)
 - Remove all mods (to avoid confusion and other possible problems)
 - Do not open older saves you might care about once the *LunarBritney_BreakApartments* package has been installed. It will break all apartment lots by design.
 - Make sure you have either City Living (recommended) or Eco Lifestyle, For Rent and the newest version of Sims4Studio installed.
@@ -38,7 +40,7 @@ Notes:
 1. Locate your game files (not in *Documents*) and go into the correct EP folder/Worlds/Areas;
 	- EP03 - City Living
 	- EP09 - Eco Lifestyle
-2. Copy and move the .world file corresponding to the district the edited apartment lot is located in. Use the [World List](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-List#ep03---city-living-worlds) to find the correct one. The world files cannot be edited while in the game file folders.
+2. Copy and move the .world file corresponding to the district the edited apartment lot is located in. Use the [World List](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-List#ep03---city-living-worlds) to find the correct one. The world files cannot be edited while in the game file folders. (At this point it is also recommended to save an unedited version of the world file.)
 3. Open the .world file, click *Batch Import* (BATCH Import!) and choose the exported Zone Object Data from before.
 4. Locate the World Lot Architecture resource for the apartment lot, by searching for the Instance found below;
 
