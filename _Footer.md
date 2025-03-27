@@ -1,0 +1,1 @@
+Repository written and maintained by Kallixer and NerdyDoll, with lots of valuable information and insights from other members of the modding community.
