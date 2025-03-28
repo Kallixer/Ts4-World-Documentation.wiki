@@ -3,6 +3,8 @@
 
 *This tutorial will cover how to unlock, adjust and edit existing apartment lots.*
 
+Find the neccessary mod package in the code tab for this Repository. (LunarBritney_BreakApartments.package)
+
 Notes:
 - While the architectural elements are done on a world default basic, the objects are done per save.
 - Foundations on apartment lots turn invisible. This is by design.
