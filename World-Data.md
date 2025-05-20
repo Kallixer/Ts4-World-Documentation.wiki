@@ -58,10 +58,19 @@ Contains the ObjectManagerID which is the LotID
 ### Lot Size
 
 * Numbers are in Hexadecimal Format. The standard biggest EA Lot is 64*64, however the game can handle bigger Lots.
-* Making lots smaller will result in holes in the world as the terrain around has a cutout for the lot.
+* Making lots smaller is not possible anymore. 
 * Making lots intersect will cause issues with clicking on the ground (where they intersect you will always get the option to travel to the other lot)
+* If you make it larger than before and then remove the world file, the game crashes when you try to load the world the modified lot is in. Even worse, if you saved the game on the modified lot and you yank back the original world file, the game will throw a load error and cause an infinite loading screen on all other lots, thus basically corrupting the save file. The game cannot start a new save file and has infinite loading screens until you remove the affected save file which had been saved with the modified lot.
 
-Standard EA Lot Sizes in Hexadecimal (_Not all lot sizes are mentioned, you can have any._)
+Why? 
+* Original lot is Square 2 (6x6) and chair have coordinates (6,2).
+* If lot becomes smaller, like Square 2 (4x4), chair coordinates (6,2) are outside the range and do not exist.,
+* If lot become bigger, like Square 1 (8x8), chair coordinates (6,2) are within the range and do exist.
+
+![LotSizes](https://github.com/user-attachments/assets/b35cb655-f07b-4d2b-9ba9-b796525e55bf)
+
+
+**Standard EA Lot Sizes in Hexadecimal** (_Not all lot sizes are mentioned, you can have any._)
 
 | Size | Hexadecimal Size | 
 | :--: | :--------------: |
