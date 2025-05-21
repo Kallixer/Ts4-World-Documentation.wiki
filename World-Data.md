@@ -64,7 +64,7 @@ Contains the ObjectManagerID which is the LotID
 
 Why? 
 * Original lot is Square 2 (6x6) and chair have coordinates (6,2).
-* If lot becomes smaller, like Square 2 (4x4), chair coordinates (6,2) are outside the range and do not exist.,
+* If lot becomes smaller, like Square 3 (4x4), chair coordinates (6,2) are outside the range and do not exist.,
 * If lot become bigger, like Square 1 (8x8), chair coordinates (6,2) are within the range and do exist.
 
 ![LotSizes](https://github.com/user-attachments/assets/b35cb655-f07b-4d2b-9ba9-b796525e55bf)
