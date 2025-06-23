@@ -133,7 +133,7 @@ Related; See bottom of the page
 	BlueprintInstance:
 	F1:
 	F2:
-	F3:
+	F3: Determines original tag on the gallery. 0 = No tag, 3 = "Orginal By [USER]"
 	FList2: [List] (Controls level offset down. An entry will move the floor down one level)
 	Items: [List] (? Affects lot pricing)
 	StyleKey: (Unused)
