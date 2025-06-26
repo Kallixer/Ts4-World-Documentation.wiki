@@ -130,7 +130,7 @@ Related; See bottom of the page
 	B1:
 	B2:
 	BList:
-	BlueprintInstance:
+	BlueprintInstance: (clearing/nulling will remove username from build (Original by: [user]))
 	F1:
 	F2:
 	F3:
