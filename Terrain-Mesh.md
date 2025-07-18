@@ -4,34 +4,11 @@
 - Should not be confused with Terrain KD Tree which is a *invisible* "representation" of the Terrain Mesh which Sims route on and the Camera rests on.
 - As this a 3D model, its data is not meant to be edited directly (in S4S), but rather a 3D editor
 
-### Data
-	Bounds:
-		MaxX:
-		MaxY:
-		MaxZ:
-		MinX:
-		MinY:
-		MinZ:
-	Indices: [List]
-	LayerIndexCount:
-	Passes: [List]
-		Entry:
-			Bounds:
-				MaxX:
-				MaxY:
-				MaxZ:
-				MinX:
-				MinY:
-				MinZ:
-			IsLigting:
-			IsOpaque:
-			Layers: [List]
-			Triangles: [List]
-	RenderableMeshes: [List]
-	Version: Resource Version
-	Vertices: [List]
-		Entry:
-			MorphY:
-			X:
-			Y:
-			Z:
+### Scaling
+The coordinates are scaled up when stored in the file, and therefore needs to be scaled when decoded or loaded into a 3D Software. 
+<br>The correct scaling can easily be found in the accompanying Terrain KD-Tree.
+
+|                Pack                |                      Scaling                     |
+| :--------------------------------: | :----------------------------------------------: |
+|  BG, EP01, EP02, EP03, GP01, GP02  |  0.015625, 0.0045777066, 0.015625 (X, Y, Z)      |
+|  EP04/GP6 >                        |  0.00390625, 0.0045777066, 0.00390625 (X, Y, Z)  |
