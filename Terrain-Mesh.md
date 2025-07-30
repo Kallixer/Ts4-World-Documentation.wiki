@@ -1,6 +1,6 @@
 > **Type:** 0xAE39399F
 
-*Each file is a chunk of the visual terrain in the world with a texture.*
+*Each file is a chunk of the visual terrain in the world with a texture. The file itself does not contain the texture, and is divided with the use of a restricted quad tree.*
 - Should not be confused with Terrain KD Tree which is a *invisible* "representation" of the Terrain Mesh which Sims route on and the Camera rests on.
 - As this a 3D model, its data is not meant to be edited directly (in S4S), but rather a 3D editor
 
