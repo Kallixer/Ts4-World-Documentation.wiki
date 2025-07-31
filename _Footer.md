@@ -1,1 +1,1 @@
-Repository written and maintained by Kallixer and NerdyDoll, with lots of valuable information and insights from other members of the modding community.
+Repository written and maintained by [Kallixer](https://www.patreon.com/c/Kallixer) and [NerdyDoll](https://www.patreon.com/c/nerdydoll/home), with lots of valuable information and insights from other members of the modding community.
