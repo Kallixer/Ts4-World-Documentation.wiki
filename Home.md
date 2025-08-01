@@ -21,7 +21,7 @@ The documentation structure is based on Sims 4 Studio and the data on each page 
 |      [[World File Header]]       |        Basic file info         |
 |          [[World Data]]          | Lot placement, rotation, size, off-lot objects |
 |    [[World Conditional Data]]    |  Conditional off-lot objects   |
-|   [[World Color Timeline Map]]   |                                |
+|   [[World Color Timeline Map]]   |               -                |
 |      [[World Camera Mesh]]       |               -                |
 |      [[World Camera Info]]       |               -                |
 |       [[Water Mask List]]        |               -                |
@@ -40,5 +40,5 @@ The documentation structure is based on Sims 4 Studio and the data on each page 
 |    [[Color Blended Terrain]]     |               -                |
 | [[World Landing Strip]] |   Routable area mapping   |
 |   [[World Manifest]]    | Non-terrain ground meshes |
-|   [[Water Manifest]]    |                           |
-|      [[World Map]]      |                           |
+|   [[Water Manifest]]    |             -             |
+|      [[World Map]]      |             -             |
