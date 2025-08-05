@@ -140,7 +140,7 @@ Related: [[World Landing Strip]]
 
 |                 Type                |           Description            |     Hash IDs       |    FootprintKey    | Pack  |
 | :---------------------------------: | :------------------------------: | :----------------: | :----------------: | :---: |
-|           OceanEntryPoint           | Point where sim can enter ocean  |  0000000000032E57  |  0000000000032E57  |     BG    |
+|           OceanEntryPoint           | Point where sim can enter ocean  |  0000000000032E57  |  32CFD5CEDB6BC5DF  |     BG    |
 |       Spawner_VisitorArrival        |      Spawnpoint for Arrival      |  00000000000062B5  |  D1E4927DCBFD4DBA  |     BG       |
 |           Spawner_Arrival           |   Spawnpoint for Player Arrival  |  00000000000062B2  |  68AD31F2CEF11600  |     BG      |
 |           Spawner_Walkby            |      Spawnpoint for walkbys      |  00000000000062B3  |  B5D254556E6E5E05  |     BG       |
