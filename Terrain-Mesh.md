@@ -10,5 +10,5 @@ The coordinates are scaled up when stored in the file, and therefore needs to be
 
 |                Pack                |                      Scaling                     |
 | :--------------------------------: | :----------------------------------------------: |
-|  BG, EP01, EP02, EP03, GP01, GP02  |  0.015625, 0.0045777066, 0.015625 (X, Y, Z)      |
+|  BG, EP01, EP02, EP03, EP18, GP01, GP02  |  0.015625, 0.0045777066, 0.015625 (X, Y, Z)      |
 |  EP04/GP6 >                        |  0.00390625, 0.0045777066, 0.00390625 (X, Y, Z)  |
