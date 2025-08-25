@@ -1,6 +1,6 @@
 > **Type:** 0x19301120
 
-*World day/night light color data*
+*World day/night light color data for each season*
 
 
 
@@ -202,3 +202,10 @@
 			UI:
 			Version:
 	Version: Resource Version
+
+
+
+***
+## PointofInterestID
+
+Ids represent Seasonal Values.
