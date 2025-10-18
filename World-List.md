@@ -227,6 +227,15 @@ The number of lots do not account for the divided apartment lots as they are con
 |      EP19_Forest_01.world      |        Everdew        |   No   |      Innisgreen    |       5        |
 |      EP19_Grove_01.world       |   Sprucederry Grove   |   No   |      Innisgreen    |       5        |
 
+## EP20 - Adventure Awaits Worlds
+
+
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
+|   EP20_GoldenRetreat_01.world  |     Crystal Valley    |   No   |     Gibbi Point    |       5        |
+|   EP20_SeabreezeSpa_01.world   |   Jellyfish Junction  |   No   |     Gibbi Point    |       4        |
+|    EP20_Wilderness_01.world    |    Wanderwood Wilds   |   No   |     Gibbi Point    |       4        |
+
 ---
 ## GP01 - Outdoor Retreat Worlds
 
