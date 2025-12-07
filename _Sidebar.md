@@ -49,6 +49,12 @@
 - [[World Map]]
 
 ## World Related Tunings
+- Ambience
+- World Description 
+
+## Lot Related Tunings
+- Household Description
+- Lot Description
 
 ## Tutorials
 - [[Apartment Lot Editing]]
