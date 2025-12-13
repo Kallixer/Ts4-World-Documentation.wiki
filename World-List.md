@@ -242,9 +242,9 @@ The number of lots do not account for the divided apartment lots as they are con
 
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
-|    GP01_Campground_01.world    |      Campground       |   No   |    Granite Falls   |       5        | 00000000 |
-|      GP01_Forest_01.world      | Granite Falls Forest  |   No   |    Granite Falls   |       1        | 00000000 |
-|  GP01_HermitDwelling_01.world  |    Hermit's House     | -Yes-  |    Granite Falls   |       1        | 00000000 |
+|    GP01_Campground_01.world    |      Campground       |   No   |    Granite Falls   |       5        | F63EDC44 |
+|      GP01_Forest_01.world      | Granite Falls Forest  |   No   |    Granite Falls   |       1        | 9B86114B |
+|  GP01_HermitDwelling_01.world  |    Hermit's House     | -Yes-  |    Granite Falls   |       1        | D0F5A1C5 |
 
 ---
 ## GP04 - Vampires Worlds
