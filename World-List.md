@@ -251,52 +251,52 @@ The number of lots do not account for the divided apartment lots as they are con
 
 |        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
 | :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
-|   GP04_VampireWorld_01.world   |   Forgotten Hollow    |   No   |  Forgotten Hollow  |       5        | 00000000 |
+|   GP04_VampireWorld_01.world   |   Forgotten Hollow    |   No   |  Forgotten Hollow  |       5        | EB7F5CC1 |
 
 ---
 ## GP06 - Jungle Adventure Worlds
 
 |        World File Name         |      World In-game Name     | Hidden |       Region       |      Lots      | World ID |
 | :----------------------------: | :-------------------------: | :----: | :----------------: | :------------: |:--------:|
-|      GP06_Jungle_01.world      |       Belomisia Jungle      |   No   |    Selvadorada     |       3        | 00000000 |
-|   GP06_Marketplace_01.world    | Puerto Llamante Marketplace |   No   |    Selvadorada     |       4        | 00000000 |
+|      GP06_Jungle_01.world      |       Belomisia Jungle      |   No   |    Selvadorada     |       3        | 149E0B3C |
+|   GP06_Marketplace_01.world    | Puerto Llamante Marketplace |   No   |    Selvadorada     |       4        | 6171DA64 |
 
 ---
 ## GP07 - Strangerville Worlds
 
 |        World File Name         |  World In-game Name | Hidden |       Region       |      Lots      | World ID |
 | :----------------------------: | :-----------------: | :----: | :----------------: | :------------: |:--------:|
-|   GP07_CraterBase_01.world     |   The ██████ Lab    |   No   |   StrangerVille    |       1        | 00000000 |
-|    GP07_Downtown_01.world      | StrangerVille Plaza |   No   |   StrangerVille    |       6        | 00000000 |
-|    GP07_Outskirts_01.world     |     Shady Acres     |   No   |   StrangerVille    |       5        | 00000000 |
+|   GP07_CraterBase_01.world     |   The ██████ Lab    |   No   |   StrangerVille    |       1        | C655BADE |
+|    GP07_Downtown_01.world      | StrangerVille Plaza |   No   |   StrangerVille    |       6        | 78512F70 |
+|    GP07_Outskirts_01.world     |     Shady Acres     |   No   |   StrangerVille    |       5        | EA7F55DC |
 ---
 ## GP08 - Realm of Magic Worlds
 
 |        World File Name         |   World In-game Name | Hidden |       Region       |      Lots      | World ID |
 | :----------------------------: | :------------------: | :----: | :----------------: | :------------: |:--------:|
-|   GP08_MagicRealm_01.world     |   The Magic Realm    | -Yes-  |   Glimmerbrook     |       1        | 00000000 |
-|    GP08_Village_01.world       | Glimmerbrook Village |   No   |   Glimmerbrook     |       5        | 00000000 |
+|   GP08_MagicRealm_01.world     |   The Magic Realm    | -Yes-  |   Glimmerbrook     |       1        | 4717B8B9 |
+|    GP08_Village_01.world       | Glimmerbrook Village |   No   |   Glimmerbrook     |       5        | 05F80465 |
 
 ---
 ## GP09 - Star Wars: Journey to Batuu Worlds
 
 |  World File Name  |   World In-game Name  | Hidden |   Region    |      Lots      | World ID |
 | :---------------: | :-------------------: | :----: | :---------: | :------------: |:--------:|
-| GP09_FOO_01.world |  First Order District | -Yes-  |   Batuu     |       1        | 00000000 |
-| GP09_RES_01.world | Resistance Encampment |   No   |   Batuu     |       1        | 00000000 |
-| GP09_SMG_01.world |  Black Spire Outpost  |   No   |   Batuu     |       1        | 00000000 |
+| GP09_FOO_01.world |  First Order District | -Yes-  |   Batuu     |       1        | 996C415A |
+| GP09_RES_01.world | Resistance Encampment |   No   |   Batuu     |       1        | DFD99434 |
+| GP09_SMG_01.world |  Black Spire Outpost  |   No   |   Batuu     |       1        | 5DC79543 |
 
 ---
 ## GP11 - My Wedding Stories Worlds
 
 |    World File Name    |   World In-game Name  | Hidden |   Region    |      Lots      | World ID |
 | :-------------------: | :-------------------: | :----: | :---------: | :------------: |:--------:|
-| GP11_Coastal_01.world |     Porto Luminoso    |   No   |   Tartosa   |       5        | 00000000 |
-|  GP11_Inland_01.world |     Terra Amorosa     |   No   |   Tartosa   |       4        | 00000000 |
+| GP11_Coastal_01.world |     Porto Luminoso    |   No   |   Tartosa   |       5        | CD29E038 |
+|  GP11_Inland_01.world |     Terra Amorosa     |   No   |   Tartosa   |       4        | 1D6ACF6B |
 
 ---
 ## GP12 - Werewolves Worlds
 
 |    World File Name    |   World In-game Name  | Hidden |     Region     |      Lots      | World ID |
 | :-------------------: | :-------------------: | :----: | :------------: | :------------: |:--------:|
-|   GP12_Town_01.world  |     Moonwood Mill     |   No   |  Moonwood Mill |       5        | 00000000 |
+|   GP12_Town_01.world  |     Moonwood Mill     |   No   |  Moonwood Mill |       5        | 6C0BD01E |
