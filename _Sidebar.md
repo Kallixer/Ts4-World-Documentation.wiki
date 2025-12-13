@@ -47,6 +47,7 @@
 - [[World Manifest]]
 - [[Water Manifest]]
 - [[World Map]]
+- [[World Camera Mesh Reference]]
 
 ## World Related Tunings
 - Ambience
