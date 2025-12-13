@@ -20,54 +20,54 @@ Related: [[.World File]], [Region](https://github.com/Kallixer/Ts4-World-Documen
 
 ## BG - Base Game Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |     Region     |      Lots      |  
-| :----------------------------: | :-------------------: | :----: | :------------: | :------------: |
-|     BG_Engagement_01.world     |     Ridgeline Drive   |   No   |    Newcrest    |       5        |
-|     BG_Engagement_02.world     |     Llama Lagoon      |   No   |    Newcrest    |       5        |
-|     BG_Engagement_03.world     |      Bridgeview       |   No   |    Newcrest    |       5        |
-|         CAS_GCW.world*         |     Create-A-Sim      | -Yes-  | Not Applicable |       -        |
-| GD_GardenCommunity_01_LL.world |     Pendula View      |   No   |  Willow Creek  |       4        | 
-|     GD_GardenEstate_02.world   |    Sage Estates       |   No   |  Willow Creek  |       2        |
-|      GD_GardenPark_01.world    | Magnolia Blossom Park |   No   |  Willow Creek  |       1        |  
-|  GD_GardenSuburbs_01_LL.world  |    Courtyard Lane     |   No   |  Willow Creek  |       5        |   
-|   GD_GardenWard_01_LL.world    |     Foundry Cove      |   No   |  Willow Creek  |       5        |  
-|     GD_RBH_glade_01.world      |     Sylvan Glade      | -Yes-  |  Willow Creek  |       1        |    
-|     GD_wardVenue_01_.world     |    Crawdad Quarter    |   No   |  Willow Creek  |       4        | 
-|    SO_CactusBeach_01.world     |    Bedrock Strait     |   No   | Oasis Springs  |       5        | 
-|    SO_CactusVenus_01.world     |     Mirage Canyon     |   No   | Oasis Springs  |       4        |  
-|  SO_celebrityEstates_01.world  |   Acquisition Butte   |   No   | Oasis Springs  |       2        |  
-|     SO_DesertPark_01.world     |   Desert Bloom Park   |   No   | Oasis Springs  |       1        | 
-|      SO_RBH_Cave_01.world      |   Forgotten Grotto    | -Yes-  | Oasis Springs  |       1        | 
-|    SO_retroSuburbs_01.world    |   Parched Prospect    |   No   | Oasis Springs  |       5        | 
-|     SO_SkywardPalms.world      |    Skyward Palms      |   No   | Oasis Springs  |       4        |   
+|        World File Name         |   World In-game Name  | Hidden |     Region     |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :------------: | :------------: |:--------:|
+|     BG_Engagement_01.world     |     Ridgeline Drive   |   No   |    Newcrest    |       5        | EAFE50A0 |
+|     BG_Engagement_02.world     |     Llama Lagoon      |   No   |    Newcrest    |       5        | EAFE50A3 |
+|     BG_Engagement_03.world     |      Bridgeview       |   No   |    Newcrest    |       5        | EAFE50A2 |
+|         CAS_GCW.world*         |     Create-A-Sim      | -Yes-  | Not Applicable |       -        | - |
+| GD_GardenCommunity_01_LL.world |     Pendula View      |   No   |  Willow Creek  |       4        | 87F255BE |
+|     GD_GardenEstate_02.world   |    Sage Estates       |   No   |  Willow Creek  |       2        | 937EB025 |
+|      GD_GardenPark_01.world    | Magnolia Blossom Park |   No   |  Willow Creek  |       1        | 496F39BE |  
+|  GD_GardenSuburbs_01_LL.world  |    Courtyard Lane     |   No   |  Willow Creek  |       5        | 8CDF7E53 |   
+|   GD_GardenWard_01_LL.world    |     Foundry Cove      |   No   |  Willow Creek  |       5        | 7160B3EB |  
+|     GD_RBH_glade_01.world      |     Sylvan Glade      | -Yes-  |  Willow Creek  |       1        | CC1AC9EB |    
+|     GD_wardVenue_01.world      |    Crawdad Quarter    |   No   |  Willow Creek  |       4        | A35651BC | 
+|    SO_CactusBeach_01.world     |    Bedrock Strait     |   No   | Oasis Springs  |       5        | 24D5700E | 
+|    SO_CactusVenus_01.world     |     Mirage Canyon     |   No   | Oasis Springs  |       4        | 4247B740 |  
+|  SO_celebrityEstates_01.world  |   Acquisition Butte   |   No   | Oasis Springs  |       2        | 46A9F272 |  
+|     SO_DesertPark_01.world     |   Desert Bloom Park   |   No   | Oasis Springs  |       1        | A9679E39 | 
+|      SO_RBH_Cave_01.world      |   Forgotten Grotto    | -Yes-  | Oasis Springs  |       1        | 9DD72524 | 
+|    SO_retroSuburbs_01.world    |   Parched Prospect    |   No   | Oasis Springs  |       5        | 2A61FF2A | 
+|     SO_SkywardPalms.world      |    Skyward Palms      |   No   | Oasis Springs  |       4        | 4A00D5F2 |   
 
 *CAS_GCW.world is the world that loads when you load Create-A-Sim.
 
 ---
 ## EP01 - Get to Work Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|    EP01_AlienWorld_01.world    |         Sixam         | -Yes-  | Magnolia Promenade |       1        |
-|    EP01_CivicCenter_01.world   |      Civic Center (Police Station/Hospital)     | -Yes-  | Magnolia Promenade |       2        |
-|    EP01_CivicCenter_02.world   |      Civic Center (Police Station/Hospital)    | -Yes-  | Magnolia Promenade |       2        |
-|    EP01_Retails_01.world       |  Magnolia Promenade   |   No   | Magnolia Promenade |       4        |
-|     EP01_ScienceLab.world      |      Science Lab      | -Yes-  | Magnolia Promenade |       1        | 
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|    EP01_AlienWorld_01.world    |         Sixam         | -Yes-  | Magnolia Promenade |       1        | A4910A3D |
+|    EP01_CivicCenter_01.world   |      Civic Center     | -Yes-  | Magnolia Promenade |       2        | 85929843 |
+|    EP01_CivicCenter_02.world   |      Civic Center     | -Yes-  | Magnolia Promenade |       2        | 85929840 |
+|    EP01_Retails_01.world       |  Magnolia Promenade   |   No   | Magnolia Promenade |       4        | 6597C9C0 |
+|     EP01_ScienceLab.world      |      Science Lab      | -Yes-  | Magnolia Promenade |       1        | 178FC341 |
 
 EP01_CivicCenter_01.world and 02 are the same?
 
 ---
 ## EP02 - Get Together Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|     EP02_Business_01.world     |     Lykke Centre      |   No   |     Windenburg     |       5        |
-|   EP02_ChaletGarden_01.world   |   Von Haunt Estate    |   No   |     Windenburg     |       1        |
-|      EP02_Island_01.world      |   The Crumbling Isle  |   No   |     Windenburg     |       5        |
-|   EP02_IslandBluff_01.world    |      The Bluffs       |   No   |     Windenburg     |       1        |
-|       EP02_OldTown.world       |      Olde Platz       |   No   |     Windenburg     |       8        | 
-|    EP02_OldTownRuins.world     |     Ancient Ruins     |   No   |     Windenburg     |       1        | 
-|        EP02_Rural.world        |       Windslar        |   No   |     Windenburg     |       6        | 
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|     EP02_Business_01.world     |     Lykke Centre      |   No   |     Windenburg     |       5        | 4B8C8091 |
+|   EP02_ChaletGarden_01.world   |   Von Haunt Estate    |   No   |     Windenburg     |       1        | 93897D05 |
+|      EP02_Island_01.world      |   The Crumbling Isle  |   No   |     Windenburg     |       5        | 40A08186 |
+|   EP02_IslandBluff_01.world    |      The Bluffs       |   No   |     Windenburg     |       1        | 5798C0D7 |
+|       EP02_OldTown_01.world    |      Olde Platz       |   No   |     Windenburg     |       8        | DC08C9FC |
+|  EP02_OldTownRuins_01.world    |     Ancient Ruins     |   No   |     Windenburg     |       1        | ED5F5303 | 
+|        EP02_Rural_01.world     |       Windslar        |   No   |     Windenburg     |       6        | CA94B421 | 
 ---
 ## EP03 - City Living Worlds
 
