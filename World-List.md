@@ -71,232 +71,232 @@ EP01_CivicCenter_01.world and 02 are the same?
 ---
 ## EP03 - City Living Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP03_ArtsQuarter_01.world    |     Arts Quarter      |   No   |     San Myshuno    |       4        |
-|   EP03_CentralPark_01.world    |    Myshuno Meadows    |   No   |     San Myshuno    |       1        |
-|     EP03_Docklands_01.world    |      Spice Market     |   No   |     San Myshuno    |       4        |
-| EP03_fashionDistrict_01.world  |   Fashion District    |   No   |     San Myshuno    |       4        |
-|        EP03_Uptown.world       |         Uptown        |   No   |     San Myshuno    |       5        | 
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|   EP03_ArtsQuarter_01.world    |     Arts Quarter      |   No   |     San Myshuno    |       4        | 4016D0FC |
+|   EP03_CentralPark_01.world    |    Myshuno Meadows    |   No   |     San Myshuno    |       1        | 6A9A503B |
+|     EP03_Docklands_01.world    |      Spice Market     |   No   |     San Myshuno    |       4        | 56CC2A65 |
+| EP03_fashionDistrict_01.world  |   Fashion District    |   No   |     San Myshuno    |       4        | F07FDE60 |
+|      EP03_Uptown_01.world      |        Uptown         |   No   |     San Myshuno    |       5        | CC56646B | 
 
 The number of lots do not account for the divided apartment lots as they are considered to be one lot by the world file.
 
 ---
 ## EP04 - Cats & Dogs Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|     EP04_Coastal_01.world      |     Cavalier Cove     |   No   |    Brindleton Bay  |       5        |
-|      EP04_Harbor_01.world      |   Whiskerman's Wharf  |   No   |    Brindleton Bay  |       5        |
-|       EP04_Island_01.world     |    Deadgrass Isle     |   No   |    Brindleton Bay  |       1        |
-|    EP04_TownSqaure_01.world    |     Sable Square      |   No   |    Brindleton Bay  |       5        |
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|     EP04_Coastal_01.world      |     Cavalier Cove     |   No   |    Brindleton Bay  |       5        | 71A96B58 |
+|      EP04_Harbor_01.world      |   Whiskerman's Wharf  |   No   |    Brindleton Bay  |       5        | AC79080F |
+|       EP04_Island_01.world     |    Deadgrass Isle     |   No   |    Brindleton Bay  |       1        | 6478DB2C |
+|    EP04_TownSquare_01.world    |     Sable Square      |   No   |    Brindleton Bay  |       5        | E65E716E |
 
 
 ---
 ## EP06 - Get Famous Worlds
 
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|  EP06_EastHollywood_01.world   |      Mirage Park      |   No   |   Del Sol Valley   |       3        |
-|  EP06_HollywoodHills_01.world  |     The Pinnacles     |   No   |   Del Sol Valley   |       3        |
-|    EP06_StarsBlvd_01.world     |  Starlight Boulevard  |   No   |   Del Sol Valley   |       5        |
-|      EP06_Studio_01.world      |    Plumbob Pictures   |  -Yes- |   Del Sol Valley   |       1        |
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|  EP06_EastHollywood_01.world   |      Mirage Park      |   No   |   Del Sol Valley   |       3        | 8A79A38B |
+|  EP06_HollywoodHills_01.world  |     The Pinnacles     |   No   |   Del Sol Valley   |       3        | 54ABEA8C |
+|    EP06_StarsBlvd_01.world     |  Starlight Boulevard  |   No   |   Del Sol Valley   |       5        | E77176F4 |
+|      EP06_Studio_01.world      |    Plumbob Pictures   |  -Yes- |   Del Sol Valley   |       1        | E48E983D |
 
 ---
 ## EP07 - Island Living Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP07_LocalIsland_01.world    |     Ohan'ali Town     |   No   |       Sulani       |       6        |
-|  EP07_Natural_Island_01.world  |       Mua Pel'am      |   No   |       Sulani       |       3        |
-|   EP07_ResortIsland_01.world   |      Lani St. Taz     |   No   |       Sulani       |       5        |
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|   EP07_LocalIsland_01.world    |     Ohan'ali Town     |   No   |       Sulani       |       6        | 70DA3030 |
+|  EP07_Natural_Island_01.world  |       Mua Pel'am      |   No   |       Sulani       |       3        | 5C5F7D5D |
+|   EP07_ResortIsland.world      |       Lani St. Taz    |   No   |       Sulani       |       5        | B919B5E8 |
 
 ---
 ## EP08 - Discover University Worlds
 
-|        World File Name         |     World In-game Name     | Hidden |       Region       |      Lots      |
-| :----------------------------: | :------------------------: | :----: | :----------------: | :------------: |
-|    EP08_ArtsCampus_01.world    | University of Britechester |   No   |     Britechester   |       4        |
-|   EP08_CollegeTown_01.world    |         Gibbs Hill         |   No   |     Britechester   |       5        |
-|    EP08_STEMCampus_01.world    |      Foxbury Institute     |   No   |     Britechester   |       4        |
+|        World File Name         |     World In-game Name     | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :------------------------: | :----: | :----------------: | :------------: |:--------:|
+|    EP08_ArtsCampus_01.world    | University of Britechester |   No   |     Britechester   |       4        | 00BE03FE |
+|   EP08_CollegeTown_01.world    |         Gibbs Hill         |   No   |     Britechester   |       5        | 8D578AC6 |
+|    EP08_STEMCampus_01.world    |      Foxbury Institute     |   No   |     Britechester   |       4        | 5760CC91 |
 
 ---
 ## EP09 - Eco Lifestyle Worlds
 
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|    EP09_Industrial_01.world    |     Port Promise      |   No   |  Evergreen Harbor  |       5        |
-|    EP09_InnerCity_01.world     |    Conifer Station    |   No   |  Evergreen Harbor  |       4        |
-|     EP09_Suburbs_01.world      |     Grims Quarry      |   No   |  Evergreen Harbor  |       4        |
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|    EP09_Industrial_01.world    |     Port Promise      |   No   |  Evergreen Harbor  |       5        | 1603F93B |
+|    EP09_InnerCity_01.world     |    Conifer Station    |   No   |  Evergreen Harbor  |       4        | 6C8B6337 |
+|     EP09_Suburbs_01.world      |     Grims Quarry      |   No   |  Evergreen Harbor  |       4        | 94D318DE |
 
 ---
 ## EP10 - Snowy Escape Worlds
 
-|        World File Name         |   World In-game Name   | Hidden |       Region       |      Lots      |
-| :----------------------------: | :--------------------: | :----: | :----------------: | :------------: |
-|     EP10_BaseCamp_01.world     | Mt. Komorebi Base Camp |  -Yes- |     Mt. Komorebi   |       1        |
-|     EP10_BaseCamp_02.world     |    The Croft Icefall   |  -Yes- |     Mt. Komorebi   |       1        |
-|     EP10_BaseCamp_03.world     |    Mt. Komorebi Peak   |  -Yes- |     Mt. Komorebi   |       1        |
-|   EP10_MountainTown_01.world   |      Senbamachi        |   No   |     Mt. Komorebi   |       5        |
-|    EP10_SummitTown_01.world    |        Yukimatsu       |   No   |     Mt. Komorebi   |       4        |
-|   EP10_TouristTown_01.world    |          Wakaba        |   No   |     Mt. Komorebi   |       5        |
+|        World File Name         |   World In-game Name   | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :--------------------: | :----: | :----------------: | :------------: |:--------:|
+|     EP10_BaseCamp_01.world     | Mt. Komorebi Base Camp |  -Yes- |     Mt. Komorebi   |       1        | C83998CE |
+|     EP10_BaseCamp_02.world     |    The Croft Icefall   |  -Yes- |     Mt. Komorebi   |       1        | C83998CD |
+|     EP10_BaseCamp_03.world     |    Mt. Komorebi Peak   |  -Yes- |     Mt. Komorebi   |       1        | C83998CC |
+|   EP10_MountainTown_01.world   |      Senbamachi        |   No   |     Mt. Komorebi   |       5        | B2F36125 |
+|    EP10_SummitTown_01.world    |        Yukimatsu       |   No   |     Mt. Komorebi   |       4        | 928E09F1 |
+|   EP10_TouristTown_01.world    |          Wakaba        |   No   |     Mt. Komorebi   |       5        | 58DFA7DC |
 
 
 ---
 ## EP11 - Cottage Living Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|      EP11_Forest_01.world      |   The Bramblewood     |   No   |  Henford-on-Bagley |       4        |
-|      EP11_Rural_01.world       |    Old New Henford    |   No   |  Henford-on-Bagley |       4        |
-|      EP11_Village_01.world     |       Finchwick       |   No   |  Henford-on-Bagley |       4        |
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|      EP11_Forest_01.world      |   The Bramblewood     |   No   |  Henford-on-Bagley |       4        | E93D0EFE |
+|      EP11_Rural_01.world       |    Old New Henford    |   No   |  Henford-on-Bagley |       4        | 00D8895D |
+|      EP11_Village_01.world     |       Finchwick       |   No   |  Henford-on-Bagley |       4        | 9DF46D15 |
 
 ---
 ## EP12 - High School Years Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|    EP12_HighSchool_01.world    |   Rockridge Heights   |   No   |     Copperdale     |       2        |
-|       EP12_Pier_01.world       |     Plumbite Cove     |   No   |     Copperdale     |       5        |
-|    EP12_TownSquare_01.world    |    Prescott Square    |   No   |     Copperdale     |       5        |
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|    EP12_HighSchool_01.world    |   Rockridge Heights   |   No   |     Copperdale     |       2        | DEFEB118 |
+|       EP12_Pier_01.world       |     Plumbite Cove     |   No   |     Copperdale     |       5        | 59B8FCF8 |
+|    EP12_TownSquare_01.world    |    Prescott Square    |   No   |     Copperdale     |       5        | B3A31707 |
 
 ---
 ## EP13 - Growing Together Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP13_AcrossTheBay_01.world   |    Hopewell Hills     |   No   |     San Sequoia    |       4        |
-|     EP13_ThePark_01.world      |    Gilbert Gardens    |   No   |     San Sequoia    |       4        |
-|    EP13_WaterFront_01.world    |   Anchorpoint Wharf   |   No   |     San Sequoia    |       4        |
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|   EP13_AcrossTheBay_01.world   |    Hopewell Hills     |   No   |     San Sequoia    |       4        | EC314A71 |
+|     EP13_ThePark_01.world      |    Gilbert Gardens    |   No   |     San Sequoia    |       4        | 9AC8FA30 |
+|    EP13_WaterFront_01.world    |   Anchorpoint Wharf   |   No   |     San Sequoia    |       4        | EA16AA13 |
 
 
 ---
 ## EP14 - Horse Ranch Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|      EP14_Park_01.world        |    Galloping Gulch    |   No   |   Chestnut Ridge   |       3        |
-|      EP14_Ranches_01.world     |      Riders' Glen     |   No   |   Chestnut Ridge   |       5        |
-|       EP14_Town_01.world       |     New Appaloosa     |   No   |   Chestnut Ridge   |       5        |
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|      EP14_Park_01.world        |    Galloping Gulch    |   No   |   Chestnut Ridge   |       3        | 1F57D9FE |
+|      EP14_Ranches_01.world     |      Riders' Glen     |   No   |   Chestnut Ridge   |       5        | 273679FC |
+|       EP14_Town_01.world       |     New Appaloosa     |   No   |   Chestnut Ridge   |       5        | A761A85A |
 
 
 ---
 ## EP15 - For Rent Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|    EP15_RiverDelta_01.world    |       Koh Sahpa       |   No   |      Tomarang      |       5        |
-|       EP15_Urban_01.world      |       Morensong       |   No   |      Tomarang      |       4        |
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|    EP15_RiverDelta_01.world    |       Koh Sahpa       |   No   |      Tomarang      |       5        | 37AE2FB7 |
+|       EP15_Urban_01.world      |       Morensong       |   No   |      Tomarang      |       4        | EF772569 |
 
 ---
 ## EP16 - Lovestruck Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|  EP16_CentralSquare_01.world   |    Plaza Mariposa     |   No   |  Ciudad Enamorada  |       4        |
-|     EP16_Downtown_01.world     |     Nuevo Corazón     |   No   |  Ciudad Enamorada  |       4        |
-|     EP16_Suburban_01.world     |     Vista Hermosa     |   No   |  Ciudad Enamorada  |       5        |
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|  EP16_CentralSquare_01.world   |    Plaza Mariposa     |   No   |  Ciudad Enamorada  |       4        | 6AFD460E |
+|     EP16_Downtown_01.world     |     Nuevo Corazón     |   No   |  Ciudad Enamorada  |       4        | 10356EF8 |
+|     EP16_Suburban_01.world     |     Vista Hermosa     |   No   |  Ciudad Enamorada  |       5        | AFD6B656 |
 
 ---
 ## EP17 - Life & Death Worlds
 
-|        World File Name         |   World In-game Name   | Hidden |     Region      |      Lots      |
-| :----------------------------: | :--------------------: | :----: | :-------------: | :------------: |
-|    EP17_Afterlife_01.world     |      Mourningvale      |   No   |     Ravenwood   |       4        |
-|   EP17_Countryside_01.world    |    Whispering Glen     |   No   |     Ravenwood   |       4        |
-|       EP17_Grim_01.world       | Netherworld Department | -Yes-  |     Ravenwood   |       1        |
-|     EP17_Village_01.world      |     Crow's Crossing    |   No   |     Ravenwood   |       5        |
+|        World File Name         |   World In-game Name   | Hidden |     Region      |      Lots      | World ID |
+| :----------------------------: | :--------------------: | :----: | :-------------: | :------------: |:--------:|
+|    EP17_Afterlife_01.world     |      Mourningvale      |   No   |     Ravenwood   |       4        | 160307BB |
+|   EP17_Countryside_01.world    |    Whispering Glen     |   No   |     Ravenwood   |       4        | 18D53A6A |
+|       EP17_Grim_01.world       | Netherworld Department | -Yes-  |     Ravenwood   |       1        | F3240686 |
+|     EP17_Village_01.world      |     Crow's Crossing    |   No   |     Ravenwood   |       5        | 83A3DEAF |
 
 ---
 ## EP18 - Businesses & Hobbies Worlds
 
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|      EP18_NewTown_01.world     |        Iverstad       |   No   |      Nordhaven     |       6        |
-|      EP18_OldTown_01.world     |       Gammelvik       |   No   |      Nordhaven     |       6        |
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|      EP18_NewTown_01.world     |        Iverstad       |   No   |      Nordhaven     |       6        | ED9D6B84 |
+|      EP18_OldTown_01.world     |       Gammelvik       |   No   |      Nordhaven     |       6        | 96190C2F |
 
 ## EP19 - Enchanted By Nature Worlds
 
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|      EP19_Coastal_01.world     |     Coast of Adhmor   |   No   |      Innisgreen    |       4        |
-|      EP19_Forest_01.world      |        Everdew        |   No   |      Innisgreen    |       5        |
-|      EP19_Grove_01.world       |   Sprucederry Grove   |   No   |      Innisgreen    |       5        |
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|      EP19_Coastal_01.world     |     Coast of Adhmor   |   No   |      Innisgreen    |       4        | 72A3C3B6 |
+|      EP19_Forest_01.world      |        Everdew        |   No   |      Innisgreen    |       5        | C76C7956 |
+|      EP19_Grove_01.world       |   Sprucederry Grove   |   No   |      Innisgreen    |       5        | 98F181DE |
 
 ## EP20 - Adventure Awaits Worlds
 
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   EP20_GoldenRetreat_01.world  |     Crystal Valley    |   No   |     Gibbi Point    |       5        |
-|   EP20_SeabreezeSpa_01.world   |   Jellyfish Junction  |   No   |     Gibbi Point    |       4        |
-|    EP20_Wilderness_01.world    |    Wanderwood Wilds   |   No   |     Gibbi Point    |       4        |
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|   EP20_GoldenRetreat_01.world  |     Crystal Valley    |   No   |     Gibbi Point    |       5        | 44B02139 |
+|   EP20_SeabreezeSpa_01.world   |   Jellyfish Junction  |   No   |     Gibbi Point    |       4        | 45FB561D |
+|    EP20_Wilderness_01.world    |    Wanderwood Wilds   |   No   |     Gibbi Point    |       4        | A5D4ECB3 |
 
 ---
 ## GP01 - Outdoor Retreat Worlds
 
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|    GP01_Campground_01.world    |      Campground       |   No   |    Granite Falls   |       5        |
-|      GP01_Forest_01.world      | Granite Falls Forest  |   No   |    Granite Falls   |       1        |
-|  GP01_HermitDwelling_01.world  |    Hermit's House     | -Yes-  |    Granite Falls   |       1        |
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|    GP01_Campground_01.world    |      Campground       |   No   |    Granite Falls   |       5        | 00000000 |
+|      GP01_Forest_01.world      | Granite Falls Forest  |   No   |    Granite Falls   |       1        | 00000000 |
+|  GP01_HermitDwelling_01.world  |    Hermit's House     | -Yes-  |    Granite Falls   |       1        | 00000000 |
 
 ---
 ## GP04 - Vampires Worlds
 
-|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |
-|   GP04_VampireWorld_01.world   |   Forgotten Hollow    |   No   |  Forgotten Hollow  |       5        |
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|   GP04_VampireWorld_01.world   |   Forgotten Hollow    |   No   |  Forgotten Hollow  |       5        | 00000000 |
 
 ---
 ## GP06 - Jungle Adventure Worlds
 
-|        World File Name         |      World In-game Name     | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-------------------------: | :----: | :----------------: | :------------: |
-|      GP06_Jungle_01.world      |       Belomisia Jungle      |   No   |    Selvadorada     |       3        |
-|   GP06_Marketplace_01.world    | Puerto Llamante Marketplace |   No   |    Selvadorada     |       4        |
+|        World File Name         |      World In-game Name     | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------------: | :----: | :----------------: | :------------: |:--------:|
+|      GP06_Jungle_01.world      |       Belomisia Jungle      |   No   |    Selvadorada     |       3        | 00000000 |
+|   GP06_Marketplace_01.world    | Puerto Llamante Marketplace |   No   |    Selvadorada     |       4        | 00000000 |
 
 ---
 ## GP07 - Strangerville Worlds
 
-|        World File Name         |  World In-game Name | Hidden |       Region       |      Lots      |
-| :----------------------------: | :-----------------: | :----: | :----------------: | :------------: |
-|   GP07_CraterBase_01.world     |   The ██████ Lab    |   No   |   StrangerVille    |       1        |
-|    GP07_Downtown_01.world      | StrangerVille Plaza |   No   |   StrangerVille    |       6        |
-|    GP07_Outskirts_01.world     |     Shady Acres     |   No   |   StrangerVille    |       5        |
+|        World File Name         |  World In-game Name | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-----------------: | :----: | :----------------: | :------------: |:--------:|
+|   GP07_CraterBase_01.world     |   The ██████ Lab    |   No   |   StrangerVille    |       1        | 00000000 |
+|    GP07_Downtown_01.world      | StrangerVille Plaza |   No   |   StrangerVille    |       6        | 00000000 |
+|    GP07_Outskirts_01.world     |     Shady Acres     |   No   |   StrangerVille    |       5        | 00000000 |
 ---
 ## GP08 - Realm of Magic Worlds
 
-|        World File Name         |   World In-game Name | Hidden |       Region       |      Lots      |
-| :----------------------------: | :------------------: | :----: | :----------------: | :------------: |
-|   GP08_MagicRealm_01.world     |   The Magic Realm    | -Yes-  |   Glimmerbrook     |       1        |
-|    GP08_Village_01.world       | Glimmerbrook Village |   No   |   Glimmerbrook     |       5        |
+|        World File Name         |   World In-game Name | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :------------------: | :----: | :----------------: | :------------: |:--------:|
+|   GP08_MagicRealm_01.world     |   The Magic Realm    | -Yes-  |   Glimmerbrook     |       1        | 00000000 |
+|    GP08_Village_01.world       | Glimmerbrook Village |   No   |   Glimmerbrook     |       5        | 00000000 |
 
 ---
 ## GP09 - Star Wars: Journey to Batuu Worlds
 
-|  World File Name  |   World In-game Name  | Hidden |   Region    |      Lots      |
-| :---------------: | :-------------------: | :----: | :---------: | :------------: |
-| GP09_FOO_01.world |  First Order District | -Yes-  |   Batuu     |       1        |
-| GP09_RES_01.world | Resistance Encampment |   No   |   Batuu     |       1        |
-| GP09_SMG_01.world |  Black Spire Outpost  |   No   |   Batuu     |       1        |
+|  World File Name  |   World In-game Name  | Hidden |   Region    |      Lots      | World ID |
+| :---------------: | :-------------------: | :----: | :---------: | :------------: |:--------:|
+| GP09_FOO_01.world |  First Order District | -Yes-  |   Batuu     |       1        | 00000000 |
+| GP09_RES_01.world | Resistance Encampment |   No   |   Batuu     |       1        | 00000000 |
+| GP09_SMG_01.world |  Black Spire Outpost  |   No   |   Batuu     |       1        | 00000000 |
 
 ---
 ## GP11 - My Wedding Stories Worlds
 
-|    World File Name    |   World In-game Name  | Hidden |   Region    |      Lots      |
-| :-------------------: | :-------------------: | :----: | :---------: | :------------: |
-| GP11_Coastal_01.world |     Porto Luminoso    |   No   |   Tartosa   |       5        |
-|  GP11_Inland_01.world |     Terra Amorosa     |   No   |   Tartosa   |       4        |
+|    World File Name    |   World In-game Name  | Hidden |   Region    |      Lots      | World ID |
+| :-------------------: | :-------------------: | :----: | :---------: | :------------: |:--------:|
+| GP11_Coastal_01.world |     Porto Luminoso    |   No   |   Tartosa   |       5        | 00000000 |
+|  GP11_Inland_01.world |     Terra Amorosa     |   No   |   Tartosa   |       4        | 00000000 |
 
 ---
 ## GP12 - Werewolves Worlds
 
-|    World File Name    |   World In-game Name  | Hidden |     Region     |      Lots      |
-| :-------------------: | :-------------------: | :----: | :------------: | :------------: |
-|   GP12_Town_01.world  |     Moonwood Mill     |   No   |  Moonwood Mill |       5        |
+|    World File Name    |   World In-game Name  | Hidden |     Region     |      Lots      | World ID |
+| :-------------------: | :-------------------: | :----: | :------------: | :------------: |:--------:|
+|   GP12_Town_01.world  |     Moonwood Mill     |   No   |  Moonwood Mill |       5        | 00000000 |
