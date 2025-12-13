@@ -4,9 +4,9 @@ Contains Lot ID and World ID.
 
 *It defines where the lots appear on screen for a world in map view. The lot positions are defined in 3D space along with a camera that is used to transform lot positions to 2D screen space.*
 
-| Table of Contents |            |            |            |       |      |
-| :---------------: | :-------:  | :--------: | :-------:  |:---:  |:---: |
-| [Data](https://github.com/Kallixer/Ts4-World-Documentation/wiki/Terrain-Data#data) | [Function of Values](https://github.com/Kallixer/Ts4-World-Documentation/wiki/Terrain-Data#function-of-values) | [Chunk Data](https://github.com/Kallixer/Ts4-World-Documentation/wiki/Terrain-Data#chunk-data) | [Color Map Data](https://github.com/Kallixer/Ts4-World-Documentation/wiki/Terrain-Data#color-map-data) | [Color Map Properties Data](https://github.com/Kallixer/Ts4-World-Documentation/wiki/Terrain-Data#color-map-properties-data) | [Terrain Sound Types](https://github.com/Kallixer/Ts4-World-Documentation/wiki/Terrain-Data#terrain-layer-sound-types) |
+| Table of Contents |            |            |            |
+| :---------------: | :-------:  | :--------: | :-------:  |
+| [Data](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Map#data) | [Lot Info](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Map#lot-info) | [World Map List](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Map#world-map-list) | [Binary Template](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Map#binary-template) |
 
 ---
 ## **Data:**
