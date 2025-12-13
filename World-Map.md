@@ -31,27 +31,36 @@ Contains Lot ID and World ID.
 
 |        World Map Instance      |        Region      |  Pack ID  |
 | :----------------------------: |:-----------------: |:--------: |
-|    EP01_AlienWorld_01.world    | Willow Creek | BG |
-|    EP01_CivicCenter_01.world   | Newcrest | BG|
-|    EP01_CivicCenter_02.world   | Oasis Springs | BG|
+|    EP01_AlienWorld_01.world    |   Willow Creek     | BG |
+|    EP01_CivicCenter_01.world   |      Newcrest      | BG| 
+|    EP01_CivicCenter_02.world   |    Oasis Springs   | BG|
 |    EP01_Retails_01.world       | Magnolia Promenade | EP01|
-|     EP01_ScienceLab.world      | Windenburg | EP02|
-|     EP01_ScienceLab.world      | Windenburg | EP02|
-|     EP01_ScienceLab.world      | Windenburg | EP02|
-|     EP01_ScienceLab.world      | Windenburg | EP02|
-|     EP01_ScienceLab.world      | Windenburg | EP02|
-|     EP01_ScienceLab.world      | Windenburg | EP02|
-|     EP01_ScienceLab.world      | Windenburg | EP02|
-|     EP01_ScienceLab.world      | Windenburg | EP02|
-|     EP01_ScienceLab.world      | Windenburg | EP02|
-|     EP01_ScienceLab.world      | Windenburg | EP02|
-|     EP01_ScienceLab.world      | Windenburg | EP02|
-|     EP01_ScienceLab.world      | Windenburg | EP02|
-|     EP01_ScienceLab.world      | Windenburg | EP02|
-|     EP01_ScienceLab.world      | Windenburg | EP02|
-|     EP01_ScienceLab.world      | Windenburg | EP02|
-
-
+|     EP01_ScienceLab.world      |     Windenburg     | EP02|
+|     EP01_ScienceLab.world      |     San Myshuno    | EP03|
+|     EP01_ScienceLab.world      |   Brindleton Bay   | EP04|
+|     EP01_ScienceLab.world      |   Del Sol Valley   | EP06|
+|     EP01_ScienceLab.world      |        Sulani      | EP07|
+|     EP01_ScienceLab.world      |    Britechester    | EP08|
+|     EP01_ScienceLab.world      |  Evergreen Harbor  | EP09|
+|     EP01_ScienceLab.world      |    Mt. Komorebi    | EP10|
+|     EP01_ScienceLab.world      |  Henford-on-Bagley | EP11|
+|     EP01_ScienceLab.world      |     Copperdale     | EP12|
+|     EP01_ScienceLab.world      |     San Sequoia    | EP13|
+|     EP01_ScienceLab.world      |   Chestnut Ridge   | EP14|
+|     EP01_ScienceLab.world      |       Tomarang     | EP15|
+|     EP01_ScienceLab.world      |  Ciudad Enamorada  | EP16|
+|     EP01_ScienceLab.world      |     Ravenwood      | EP17|
+|     EP01_ScienceLab.world      |       Nordhaven    | EP18|
+|     EP01_ScienceLab.world      |     Innisgreen     | EP19|
+|     EP01_ScienceLab.world      |     Gibbi Point    | EP20|
+|     EP01_ScienceLab.world      |    Granite Falls   | GP01|
+|     EP01_ScienceLab.world      |  Forgotten Hollow  | GP04|
+|     EP01_ScienceLab.world      |    Selvadorada     | GP06|
+|     EP01_ScienceLab.world      |    StrangerVille   | GP07|
+|     EP01_ScienceLab.world      |    Glimmerbrook    | GP08|
+|     EP01_ScienceLab.world      |        Batuu       | GP09|
+|     EP01_ScienceLab.world      |      Tartosa       | GP11|
+|     EP01_ScienceLab.world      |    Moonwood Mill   | GP12|
 
 
 
