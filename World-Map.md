@@ -31,36 +31,36 @@ Contains Lot ID and World ID.
 
 |        World Map Instance      |        Region      |  Pack ID  |
 | :----------------------------: |:-----------------: |:--------: |
-|    EP01_AlienWorld_01.world    |   Willow Creek     | BG |
-|    EP01_CivicCenter_01.world   |      Newcrest      | BG| 
-|    EP01_CivicCenter_02.world   |    Oasis Springs   | BG|
-|    EP01_Retails_01.world       | Magnolia Promenade | EP01|
-|     EP01_ScienceLab.world      |     Windenburg     | EP02|
-|     EP01_ScienceLab.world      |     San Myshuno    | EP03|
-|     EP01_ScienceLab.world      |   Brindleton Bay   | EP04|
-|     EP01_ScienceLab.world      |   Del Sol Valley   | EP06|
-|     EP01_ScienceLab.world      |        Sulani      | EP07|
-|     EP01_ScienceLab.world      |    Britechester    | EP08|
-|     EP01_ScienceLab.world      |  Evergreen Harbor  | EP09|
-|     EP01_ScienceLab.world      |    Mt. Komorebi    | EP10|
-|     EP01_ScienceLab.world      |  Henford-on-Bagley | EP11|
-|     EP01_ScienceLab.world      |     Copperdale     | EP12|
-|     EP01_ScienceLab.world      |     San Sequoia    | EP13|
-|     EP01_ScienceLab.world      |   Chestnut Ridge   | EP14|
-|     EP01_ScienceLab.world      |       Tomarang     | EP15|
-|     EP01_ScienceLab.world      |  Ciudad Enamorada  | EP16|
-|     EP01_ScienceLab.world      |     Ravenwood      | EP17|
-|     EP01_ScienceLab.world      |       Nordhaven    | EP18|
-|     EP01_ScienceLab.world      |     Innisgreen     | EP19|
-|     EP01_ScienceLab.world      |     Gibbi Point    | EP20|
-|     EP01_ScienceLab.world      |    Granite Falls   | GP01|
-|     EP01_ScienceLab.world      |  Forgotten Hollow  | GP04|
-|     EP01_ScienceLab.world      |    Selvadorada     | GP06|
-|     EP01_ScienceLab.world      |    StrangerVille   | GP07|
-|     EP01_ScienceLab.world      |    Glimmerbrook    | GP08|
-|     EP01_ScienceLab.world      |        Batuu       | GP09|
-|     EP01_ScienceLab.world      |      Tartosa       | GP11|
-|     EP01_ScienceLab.world      |    Moonwood Mill   | GP12|
+|        7FF94306A2E13469        |   Willow Creek     | BG |
+|        20DB0BCB8404FC80        |      Newcrest      | BG| 
+|        AAC33A32114214F3        |    Oasis Springs   | BG|
+|        03ED04BAF106C606        | Magnolia Promenade | EP01|
+|        07512D800595E8CC        |     Windenburg     | EP02|
+|        AE78789B0D1A46F3        |     San Myshuno    | EP03|
+|        E8B255E3C0C7EA98        |   Brindleton Bay   | EP04|
+|        7256EB011CA14C38        |   Del Sol Valley   | EP06|
+|        7B3A01504C059FAF        |        Sulani      | EP07|
+|        9FD75944B340DC85        |    Britechester    | EP08|
+|        0DF5E4A8B535B09C        |  Evergreen Harbor  | EP09|
+|        4EB88DA83089F71D        |    Mt. Komorebi    | EP10|
+|        8539C1F23B07721C        |  Henford-on-Bagley | EP11|
+|        B7A7C2B197D600F8        |     Copperdale     | EP12|
+|        061976C6F782FA02        |     San Sequoia    | EP13|
+|        B7A66FBE558B774E        |   Chestnut Ridge   | EP14|
+|        319A170B886CD1B1        |       Tomarang     | EP15|
+|        DC17E09DBE9546AA        |  Ciudad Enamorada  | EP16|
+|        1DBE4A69286A227F        |     Ravenwood      | EP17|
+|        17C165989A2D06A8        |       Nordhaven    | EP18|
+|        3530D12CA47269DD        |     Innisgreen     | EP19|
+|        5335905556F92DFD        |     Gibbi Point    | EP20|
+|        7C13F3270574C1D1        |    Granite Falls   | GP01|
+|        B09AF66F544596E1        |  Forgotten Hollow  | GP04|
+|        C5D8D7BDB9E6369F        |    Selvadorada     | GP06|
+|        5AD6900DB7E0D970        |    StrangerVille   | GP07|
+|        02D4732DAA3BE782        |    Glimmerbrook    | GP08|
+|        2A233B34B786B2A7        |        Batuu       | GP09|
+|        E58C575D053FB61D        |      Tartosa       | GP11|
+|        DE8EF4782431453E        |    Moonwood Mill   | GP12|
 
 
 
