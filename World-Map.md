@@ -26,6 +26,7 @@ Contains Lot ID and World ID.
 
 ## Lot Info
 
+The order of Lots in the List determine the overlay order for lots closer to each other.
 
 ## World Map List
 
