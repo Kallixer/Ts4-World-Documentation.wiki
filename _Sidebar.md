@@ -58,7 +58,6 @@
 - Region Tuning
 - Street Tuning
 
-
 ## Lot Related Tunings
 - Household Description
 - Lot Description
