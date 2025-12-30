@@ -58,9 +58,15 @@
 - Region Tuning
 - Street Tuning
 
-## Lot Related Tunings
+## Other World Related Tunings
+- ConditionalLayer
+
+## Lot Related Resources
 - Household Description
 - Lot Description
+- World Lot Thumbnail
+- Lot Thumbnail Preview
+- Household Template
 
 ## Tutorials
 - [[Apartment Lot Editing]]
