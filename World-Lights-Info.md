@@ -6,14 +6,14 @@
 	Items:
 		Entry:
 			DefinitonInstance:
-			F10: Green Channel
-			F11: Blue Channel
-			F12: Opacity
-			F13: Intensity
-			F14: Size
+			F10: 
+			F11: 
+			F12: 
+			F13:
+			F14:
 			F8:
-			F9: Red Channel
-			Flags: Edge Appearance 
+			F9:
+			Flags:
 			ObjectID: FNV64 Hash
 			Orientation: Quaternion Rotation
 			Position: X, Z, Y
