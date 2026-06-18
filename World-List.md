@@ -236,6 +236,16 @@ The number of lots do not account for the divided apartment lots as they are con
 |   EP20_SeabreezeSpa_01.world   |   Jellyfish Junction  |   No   |     Gibbi Point    |       4        | 45FB561D |
 |    EP20_Wilderness_01.world    |    Wanderwood Wilds   |   No   |     Gibbi Point    |       4        | A5D4ECB3 |
 
+## EP20 - Royalty & Legacy Worlds
+
+
+|        World File Name         |   World In-game Name  | Hidden |       Region       |      Lots      | World ID |
+| :----------------------------: | :-------------------: | :----: | :----------------: | :------------: |:--------:|
+|   EP21_Arid_01.world           |     Dambele           |   No   |     Ondarion       |       5        | 129AABE4 |
+|   EP21_Coast_01.world          |     Verdemar          |   No   |     Ondarion       |       6        | 76747004 |
+|   EP21_Lake_01.world           |     Bellacorde        |   No   |     Ondarion       |       5        | A0C42899 |
+
+
 ---
 ## GP01 - Outdoor Retreat Worlds
 
