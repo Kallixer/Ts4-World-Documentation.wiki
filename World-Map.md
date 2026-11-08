@@ -4,9 +4,9 @@ Contains Lot ID and World ID.
 
 *It defines where the lots appear on screen for a world in map view. The lot positions are defined in 3D space along with a camera that is used to transform lot positions to 2D screen space.*
 
-| Table of Contents |            |            |            |
-| :---------------: | :-------:  | :--------: | :-------:  |
-| [Data](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Map#data) | [Lot Info](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Map#lot-info) | [World Map List](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Map#world-map-list) | [Binary Template](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Map#binary-template) |
+| Table of Contents |            |            |
+| :---------------: | :--------: | :-------:  |
+| [Data](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Map#data) | [World Map List](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Map#world-map-list) | [Binary Template](https://github.com/Kallixer/Ts4-World-Documentation/wiki/World-Map#binary-template) |
 
 ---
 ## **Data:**
@@ -23,10 +23,6 @@ Contains Lot ID and World ID.
 			Size:
 			WorldID:
 	Version: Resource Version
-
-## Lot Info
-
-The order of Lots in the List determine the overlay order for lots closer to each other.
 
 ## World Map List
 
